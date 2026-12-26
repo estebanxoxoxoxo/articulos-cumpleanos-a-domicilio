@@ -13,6 +13,10 @@ module.exports = {
   // [ZONA] dónde se entrega gratis. Aparece en la portada, las fichas y las preguntas.
   zona: 'Madrid',
 
+  // Con qué cifras empiezan los códigos postales donde se entrega (28 = Comunidad de Madrid).
+  // La cesta no deja enviar pedidos a otros. Lista vacía: acepta cualquiera.
+  codigosPostales: ['28'],
+
   contacto: {
     // [WHATSAPP] solo dígitos, con prefijo y sin +. Ejemplo: '34600111222'.
     // Vacío: el pedido se abre en WhatsApp y el cliente tiene que elegir a quién mandarlo.

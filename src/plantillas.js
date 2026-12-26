@@ -102,7 +102,7 @@ ${cuerpo}
   </div>
 </footer>
 ${cesta()}
-<script>window.TIENDA=${json({ colores: C.colores, portada: C.portada, whatsapp: C.contacto.whatsapp, antelacion: C.antelacion, marca: C.marca })}</script>
+<script>window.TIENDA=${json({ colores: C.colores, portada: C.portada, whatsapp: C.contacto.whatsapp, zona: C.zona, codigosPostales: C.codigosPostales, antelacion: C.antelacion, marca: C.marca })}</script>
 ${scripts}
 <script src="/assets/js/globos.js" defer></script>
 <script src="/assets/js/tienda.js" defer></script>

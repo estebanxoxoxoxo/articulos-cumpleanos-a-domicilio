@@ -192,6 +192,14 @@
   $$('[data-abrir-cesta]').forEach((b) => b.addEventListener('click', () => { cesta(); dlg.showModal(); }));
   $$('[data-cerrar]').forEach((b) => b.addEventListener('click', () => dlg.close()));
   dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+  // Solo se entrega en la zona: el aviso sale al completar el código postal
+  const revisarCp = () => {
+    const v = form.cp.value.trim();
+    const fuera = /^\d{5}$/.test(v) && T.codigosPostales.length && !T.codigosPostales.some((z) => v.startsWith(z));
+    form.cp.setCustomValidity(fuera ? `Por ahora solo entregamos en ${T.zona} (códigos postales que empiezan por ${T.codigosPostales.join(' o ')}).` : '');
+    return fuera;
+  };
+  form.cp.addEventListener('input', () => { if (revisarCp()) form.cp.reportValidity(); });
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const c = leer('cad-cesta', []);

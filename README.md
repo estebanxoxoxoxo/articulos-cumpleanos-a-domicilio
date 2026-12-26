@@ -40,7 +40,7 @@ La cesta se guarda en el navegador. Al terminar se abre WhatsApp con el pedido e
 
 - [ ] `contacto.whatsapp`: sin número, WhatsApp pregunta al cliente a quién enviar el pedido.
 - [ ] `marca`, `url` y `contacto.email`: son provisionales.
-- [ ] `zona`: ahora dice Madrid. Es donde se promete el envío gratis.
+- [ ] `zona`: ahora dice Madrid. Es donde se promete el envío gratis. `codigosPostales` limita la cesta a los que empiezan por 28.
 - [ ] Aviso legal: completar los campos entre corchetes.
 - [ ] Fotos: llevan el logo de Mis Globos.
 
