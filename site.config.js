@@ -32,7 +32,7 @@ module.exports = {
   antelacion: 1,
 
   // Edad y color con los que abre la portada
-  portada: { edad: 40, color: 'Fucsia' },
+  portada: { edad: 40, color: 'Oro' },
 
   /**
    * Colores de los números. foil: color del globo (tres valores = degradado).

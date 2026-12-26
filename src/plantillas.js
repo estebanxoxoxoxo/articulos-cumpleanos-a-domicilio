@@ -90,7 +90,7 @@ ${cuerpo}
 <footer class="pie">
   <p class="pie-logo">${esc(C.marca)}</p>
   <div class="pie-cols">
-    <p>Globos de cumpleaños inflados y entregados en casa, con el envío gratis en ${esc(C.zona)}.</p>
+    <p>Globos de cumpleaños a domicilio, inflados en tu casa, con el envío gratis en ${esc(C.zona)}.</p>
     <ul>${C.categorias.map((c) => `<li><a href="/#catalogo" data-ir="${c.id}">${c.nombre}</a></li>`).join('')}</ul>
     <ul>
       <li><a href="mailto:${C.contacto.email}">${C.contacto.email}</a></li>

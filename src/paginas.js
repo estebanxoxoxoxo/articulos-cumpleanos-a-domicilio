@@ -4,8 +4,7 @@ const RAIL = ['ramo-de-globos-momento-radiante', 'pack-doble-cumpleanos-animado'
 
 const FAQ = [
   ['¿El envío es gratis de verdad?', `Sí. En ${C.zona} llevamos el pedido a domicilio sin coste y sin importe mínimo: el precio que ves es el que pagas.`],
-  ['¿Los globos llegan inflados?', 'Sí, llegan inflados y montados, con sus pesas. Los ramos con helio flotan desde que entran por la puerta. Las figuras gigantes se quedan de pie; en cada ficha indicamos si flotan o no.'],
-  ['¿Puedo elegir la edad y el color?', 'En todos los productos de «Con su edad» eliges los dos números. En la mayoría también eliges el color entre 16. Las fotos son un ejemplo: tus números van con la edad que marques.'],
+  ['¿Los globos llegan inflados?', 'Para preservar la calidad de los productos, los inflamos en el domicilio de entrega. Las cajas sorpresa son la excepción: llegan ya armadas, con los globos inflados dentro.'],
   ['¿Con cuánto tiempo tengo que pedir?', 'El calendario de la cesta te muestra el primer día disponible. Las decoraciones con montaje conviene reservarlas con más antelación.'],
   ['¿Cómo pago?', 'Al terminar, tu pedido se abre escrito en WhatsApp. Te confirmamos que hay existencias, el día y la franja, y acordamos el pago ahí mismo.'],
   ['¿Qué incluyen las decoraciones con montaje?', 'Los arcos y paneles los montamos en el lugar de la fiesta y los recogemos al terminar. El montaje está incluido en el precio.'],
@@ -20,7 +19,7 @@ function inicio() {
 <section class="hero">
   <div class="hero-txt">
     <h1>¿Cuántos cumple?</h1>
-    <p class="hero-sub">Elige la edad y el color. Llevamos los globos a su casa, inflados y listos, con el <strong>envío gratis en ${esc(C.zona)}</strong>.</p>
+    <p class="hero-sub">Elige la edad y el color. Llevamos los globos a su casa y los inflamos allí, con el <strong>envío gratis en ${esc(C.zona)}</strong>.</p>
     <form class="hero-ctl" data-elige>
       ${edadCtl(edad)}
       <div class="hero-col"><p>Color: <b data-color-nombre>${color}</b></p>${swatches(Object.keys(C.colores), color, 'color')}</div>
@@ -35,8 +34,8 @@ function inicio() {
 </section>
 
 <section class="rail-sec" id="con-edad">
-  <h2>Un <span data-edad-txt>${edad}</span> para que lo vea toda la calle</h2>
-  <p class="sec-sub">Las fotos muestran otras edades. El tuyo lo preparamos con el <span data-edad-txt>${edad}</span> y en el color que elijas.</p>
+  <h2>Globos número</h2>
+  <p class="sec-sub">Combínalos como quieras.</p>
   <ul class="rail">${RAIL.map((s) => tarjeta(porSlug(s))).join('')}</ul>
 </section>
 
@@ -61,28 +60,26 @@ function inicio() {
 <section class="franja">
   <div class="franja-foto"><img src="${foto(caja.fotos[0])}" alt="Un niño abre una caja blanca de la que salen globos metalizados" loading="lazy" width="1000" height="1000"></div>
   <div class="franja-txt">
-    <h2>Abre la caja y salen volando</h2>
-    <p>Llega una caja de un metro de alto. Al levantar la tapa suben los globos: una tarta, un balón, una burbuja o una esfera con la canción que le quieras dedicar.</p>
+    <h2>Cajas sorpresa</h2>
     <a class="btn" href="#catalogo" data-ir="cajas">Ver cajas desde ${eur(minimo('cajas'))}</a>
   </div>
 </section>
 
 <section class="deco">
   <div class="deco-txt">
-    <h2>Y si la fiesta es grande, vamos a montarla</h2>
-    <p>Arcos, paneles y guirnaldas de globos para la mesa de la tarta y las fotos de grupo. Lo montamos en el lugar y lo recogemos al terminar.</p>
+    <h2>Eventos</h2>
+    <p>Arcos, paneles y guirnaldas de globos para la mesa de la tarta y las fotos de grupo. Inauguraciones, eventos corporativos, montajes profesionales para eventos de empresa, presentaciones y acciones de marca.</p>
     <a class="btn" href="#catalogo" data-ir="decoracion">Ver decoraciones</a>
   </div>
   <a class="deco-a" href="${url(deco)}"><img src="${foto(deco.fotos[0])}" alt="${esc(deco.nombre)}" loading="lazy" width="1000" height="1000"><span>${esc(deco.nombre)} <b>${eur(deco.precio)}</b></span></a>
   <a class="deco-b" href="${url(deco2)}"><img src="${foto(deco2.fotos[0])}" alt="${esc(deco2.nombre)}" loading="lazy" width="1000" height="1000"><span>${esc(deco2.nombre)} <b>${eur(deco2.precio)}</b></span></a>
 </section>
 
-<section class="pasos">
-  <h2>De la pantalla a su puerta</h2>
+<section class="pasos" aria-label="Cómo funciona">
   <ol>
     <li><h3>Eliges los globos</h3><p>Marcas la edad, el color y, si el modelo lo permite, el nombre o la frase.</p></li>
     <li><h3>Dices cuándo y dónde</h3><p>Día, franja de mañana o tarde y dirección. Te confirmamos todo por WhatsApp.</p></li>
-    <li><h3>Llamamos al timbre</h3><p>Llegan inflados, con sus pesas, listos para la foto. El envío no se cobra.</p></li>
+    <li><h3>Llamamos al timbre</h3><p>Los inflamos allí mismo y los dejamos con sus pesas, listos para la foto. El envío no se cobra.</p></li>
   </ol>
 </section>
 
@@ -92,7 +89,7 @@ function inicio() {
 </section>`;
   return base({
     titulo: `Globos de cumpleaños a domicilio con envío gratis | ${C.marca}`,
-    desc: `Ramos con su edad, cajas sorpresa y decoraciones de globos para cumpleaños. Llegan inflados a domicilio en ${C.zona}, con envío gratis.`,
+    desc: `Ramos con su edad, cajas sorpresa y decoraciones de globos para cumpleaños. Los inflamos en tu domicilio en ${C.zona}, con envío gratis.`,
     ruta: '/', clase: 'p-inicio', cuerpo,
     ld: { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   });
