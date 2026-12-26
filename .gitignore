@@ -1,0 +1,19 @@
+# Generado por npm run build
+dist/
+
+# Dependencias
+node_modules/
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
+.vercel/
+*.log

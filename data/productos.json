@@ -1,0 +1,4497 @@
+[
+ {
+  "slug": "ramo-feliz-cumpleanos-cromados",
+  "nombre": "Ramo Feliz Cumpleaños Cromados",
+  "cat": "ramos",
+  "precio": 13.7,
+  "desc": "Globos cromados con el mensaje de feliz cumpleaños. Eliges cuántos.",
+  "incluye": [
+   "De 3 a 15 globos de látex cromados con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-feliz-cumpleanos-cromados-1",
+   "ramo-feliz-cumpleanos-cromados-2"
+  ],
+  "desde": true,
+  "precios": {
+   "3": 13.7,
+   "6": 25.4,
+   "9": 37.1,
+   "12": 48.8,
+   "15": 60.5
+  },
+  "opciones": [
+   {
+    "n": "Globos",
+    "v": [
+     "3",
+     "6",
+     "9",
+     "12",
+     "15"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-globos-cromados",
+  "nombre": "Ramo Globos Cromados",
+  "cat": "ramos",
+  "precio": 12.95,
+  "desc": "Globos cromados de todos los colores. Eliges cuántos.",
+  "incluye": [
+   "De 3 a 15 globos de látex con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-globos-cromados-1"
+  ],
+  "desde": true,
+  "precios": {
+   "3": 12.95,
+   "6": 23.9,
+   "9": 34.85,
+   "12": 45.8,
+   "15": 56.75
+  },
+  "opciones": [
+   {
+    "n": "Globos",
+    "v": [
+     "3",
+     "6",
+     "9",
+     "12",
+     "15"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "arreglo-de-globos-numeros-unidos",
+  "nombre": "Arreglo de Globos Números Unidos",
+  "cat": "edad",
+  "precio": 31.5,
+  "desc": "Los dos números, enlazados entre sí y flotando de una sola pesa. Sencillo y muy grande.",
+  "incluye": [
+   "2 globos de número con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "arreglo-de-globos-numeros-unidos-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-doble-numero-fantasia-cromada",
+  "nombre": "Ramo de globos doble número fantasía cromada",
+  "cat": "edad",
+  "precio": 66.0,
+  "desc": "Los números en el centro y un ramo de cromados a cada lado. Llena una pared entera.",
+  "incluye": [
+   "2 globos de número de 86 cm, con helio",
+   "8 globos de látex lisos cromados de 30 cm con helio",
+   "4 pesas"
+  ],
+  "fotos": [
+   "ramo-de-globos-doble-numero-fantasia-cromada-1",
+   "ramo-de-globos-doble-numero-fantasia-cromada-2"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "globo-gigante-de-regalo-de-cumpleanos",
+  "nombre": "Globo Gigante de Cumpleaños",
+  "cat": "gigantes",
+  "precio": 22.35,
+  "desc": "Una figura de más de un metro que se queda de pie sola. No flota y aguanta días en interior.",
+  "incluye": [
+   "1 globo gigante de unos 120 cm, ya inflado"
+  ],
+  "fotos": [
+   "globo-gigante-de-regalo-de-cumpleanos-1",
+   "globo-gigante-de-regalo-de-cumpleanos-2",
+   "globo-gigante-de-regalo-de-cumpleanos-3"
+  ],
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Regalo",
+     "Estrellas",
+     "Tarta"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-doble-numero",
+  "nombre": "Ramo de globos doble número",
+  "cat": "edad",
+  "precio": 44.1,
+  "desc": "Los números de pie sobre una base de globos, con uno personalizado al lado.",
+  "incluye": [
+   "2 globos de número",
+   "1 base de globos",
+   "1 globo de 45 cm personalizado"
+  ],
+  "fotos": [
+   "ramo-de-globos-doble-numero-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "pack-doble-cumpleanos-animado-rosegold",
+  "nombre": "Pack Doble Cumpleaños Animado Rosegold",
+  "cat": "edad",
+  "precio": 59.9,
+  "desc": "Los dos números y un ramo de cinco globos a juego, cada uno con su pesa.",
+  "incluye": [
+   "2 globos de número de 86 cm",
+   "3 globos de látex lisos de 30 cm",
+   "2 globos impresos de 45 cm",
+   "3 pesas"
+  ],
+  "fotos": [
+   "pack-doble-cumpleanos-animado-rosegold-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-doble-numero",
+  "nombre": "Ramo doble número elegante",
+  "cat": "edad",
+  "precio": 53.9,
+  "desc": "Los números arriba y seis globos justo debajo. Queda elegante en cualquier rincón.",
+  "incluye": [
+   "2 globos de número con helio",
+   "6 globos de látex con helio",
+   "2 pesas"
+  ],
+  "fotos": [
+   "ramo-doble-numero-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-estrellas",
+  "nombre": "Ramo Estrellas",
+  "cat": "ramos",
+  "precio": 20.0,
+  "desc": "Solo estrellas. Eliges cuántas y de qué color.",
+  "incluye": [
+   "De 3 a 10 globos estrella",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-estrellas-1",
+   "ramo-estrellas-2"
+  ],
+  "desde": true,
+  "precios": {
+   "Azul|3": 20.0,
+   "Azul|4": 26.0,
+   "Azul|5": 32.0,
+   "Azul|6": 38.0,
+   "Azul|7": 44.0,
+   "Azul|8": 50.0,
+   "Azul|9": 56.0,
+   "Azul|10": 62.0,
+   "Azul claro|3": 20.0,
+   "Azul claro|4": 26.0,
+   "Azul claro|5": 32.0,
+   "Azul claro|6": 38.0,
+   "Azul claro|7": 44.0,
+   "Azul claro|8": 50.0,
+   "Azul claro|9": 56.0,
+   "Azul claro|10": 62.0,
+   "Blanco|3": 20.0,
+   "Blanco|4": 26.0,
+   "Blanco|5": 32.0,
+   "Blanco|6": 38.0,
+   "Blanco|7": 44.0,
+   "Blanco|8": 50.0,
+   "Blanco|9": 56.0,
+   "Blanco|10": 62.0,
+   "Crema|3": 20.0,
+   "Crema|4": 26.0,
+   "Crema|5": 32.0,
+   "Crema|6": 38.0,
+   "Crema|7": 44.0,
+   "Crema|8": 50.0,
+   "Crema|9": 56.0,
+   "Crema|10": 62.0,
+   "Fucsia|3": 20.0,
+   "Fucsia|4": 26.0,
+   "Fucsia|5": 32.0,
+   "Fucsia|6": 38.0,
+   "Fucsia|7": 44.0,
+   "Fucsia|8": 50.0,
+   "Fucsia|9": 56.0,
+   "Fucsia|10": 62.0,
+   "Iridiscente|3": 20.0,
+   "Iridiscente|4": 26.0,
+   "Iridiscente|5": 32.0,
+   "Iridiscente|6": 38.0,
+   "Iridiscente|7": 44.0,
+   "Iridiscente|8": 50.0,
+   "Iridiscente|9": 56.0,
+   "Iridiscente|10": 62.0,
+   "Negro|3": 20.0,
+   "Negro|4": 26.0,
+   "Negro|5": 32.0,
+   "Negro|6": 38.0,
+   "Negro|7": 44.0,
+   "Negro|8": 50.0,
+   "Negro|9": 56.0,
+   "Negro|10": 62.0,
+   "Lila satín|3": 20.0,
+   "Lila satín|4": 26.0,
+   "Lila satín|5": 32.0,
+   "Lila satín|6": 38.0,
+   "Lila satín|7": 44.0,
+   "Lila satín|8": 50.0,
+   "Lila satín|9": 56.0,
+   "Lila satín|10": 62.0,
+   "Oro|3": 20.0,
+   "Oro|4": 26.0,
+   "Oro|5": 32.0,
+   "Oro|6": 38.0,
+   "Oro|7": 44.0,
+   "Oro|8": 50.0,
+   "Oro|9": 56.0,
+   "Oro|10": 62.0,
+   "Oro satín|3": 20.0,
+   "Oro satín|4": 26.0,
+   "Oro satín|5": 32.0,
+   "Oro satín|6": 38.0,
+   "Oro satín|7": 44.0,
+   "Oro satín|8": 50.0,
+   "Oro satín|9": 56.0,
+   "Oro satín|10": 62.0,
+   "Plata|3": 20.0,
+   "Plata|4": 26.0,
+   "Plata|5": 32.0,
+   "Plata|6": 38.0,
+   "Plata|7": 44.0,
+   "Plata|8": 50.0,
+   "Plata|9": 56.0,
+   "Plata|10": 62.0,
+   "Rojo|3": 20.0,
+   "Rojo|4": 26.0,
+   "Rojo|5": 32.0,
+   "Rojo|6": 38.0,
+   "Rojo|7": 44.0,
+   "Rojo|8": 50.0,
+   "Rojo|9": 56.0,
+   "Rojo|10": 62.0,
+   "Rosa pastel|3": 20.0,
+   "Rosa pastel|4": 26.0,
+   "Rosa pastel|5": 32.0,
+   "Rosa pastel|6": 38.0,
+   "Rosa pastel|7": 44.0,
+   "Rosa pastel|8": 50.0,
+   "Rosa pastel|9": 56.0,
+   "Rosa pastel|10": 62.0,
+   "Rosegold|3": 20.0,
+   "Rosegold|4": 26.0,
+   "Rosegold|5": 32.0,
+   "Rosegold|6": 38.0,
+   "Rosegold|7": 44.0,
+   "Rosegold|8": 50.0,
+   "Rosegold|9": 56.0,
+   "Rosegold|10": 62.0,
+   "Turquesa|3": 20.0,
+   "Turquesa|4": 26.0,
+   "Turquesa|5": 32.0,
+   "Turquesa|6": 38.0,
+   "Turquesa|7": 44.0,
+   "Turquesa|8": 50.0,
+   "Turquesa|9": 56.0,
+   "Turquesa|10": 62.0,
+   "Verde|3": 20.0,
+   "Verde|4": 26.0,
+   "Verde|5": 32.0,
+   "Verde|6": 38.0,
+   "Verde|7": 44.0,
+   "Verde|8": 50.0,
+   "Verde|9": 56.0,
+   "Verde|10": 62.0,
+   "Verde menta|3": 20.0,
+   "Verde menta|4": 26.0,
+   "Verde menta|5": 32.0,
+   "Verde menta|6": 38.0,
+   "Verde menta|7": 44.0,
+   "Verde menta|8": 50.0,
+   "Verde menta|9": 56.0,
+   "Verde menta|10": 62.0
+  },
+  "opciones": [
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Azul claro",
+     "Blanco",
+     "Crema",
+     "Fucsia",
+     "Iridiscente",
+     "Negro",
+     "Lila satín",
+     "Oro",
+     "Oro satín",
+     "Plata",
+     "Rojo",
+     "Rosa pastel",
+     "Rosegold",
+     "Turquesa",
+     "Verde",
+     "Verde menta"
+    ]
+   },
+   {
+    "n": "Globos",
+    "v": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-doble-numero-dulce-ilusion",
+  "nombre": "Ramo de globos doble número Dulce Ilusión",
+  "cat": "edad",
+  "precio": 155.8,
+  "desc": "Números, burbujas con confeti y doce globos: un fondo de fotos completo.",
+  "incluye": [
+   "2 globos de número con helio",
+   "2 burbujas de 70 cm con confeti",
+   "12 globos de látex",
+   "4 pesas"
+  ],
+  "fotos": [
+   "ramo-de-globos-doble-numero-dulce-ilusion-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-en-escalera",
+  "nombre": "Ramo Escalera Feliz Cumpleaños",
+  "cat": "ramos",
+  "precio": 23.9,
+  "desc": "Seis globos de colores a distintas alturas, con el mensaje de feliz cumpleaños.",
+  "incluye": [
+   "6 globos de látex con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-en-escalera-1"
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-numeros-en-columna",
+  "nombre": "Ramo de globos con números en columna",
+  "cat": "edad",
+  "precio": 64.05,
+  "desc": "Los números en lo alto de una columna de globos, con dos burbujas que llevan tu frase.",
+  "incluye": [
+   "2 globos de número",
+   "2 globos burbuja personalizados con la frase que tú elijas",
+   "1 columna orgánica de globos (incluye pesa)"
+  ],
+  "fotos": [
+   "ramo-de-globos-numeros-en-columna-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "ramo-de-globos-momento-radiante",
+  "nombre": "Ramo de globos Momento Radiante",
+  "cat": "edad",
+  "precio": 46.7,
+  "desc": "Los números sobre una base ancha de globos en el mismo tono.",
+  "incluye": [
+   "2 globos de número",
+   "1 base de globos orgánica"
+  ],
+  "fotos": [
+   "ramo-de-globos-momento-radiante-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-magico",
+  "nombre": "Ramo de globos Mágico",
+  "cat": "edad",
+  "precio": 53.2,
+  "desc": "Números, base de globos y un globo metalizado que asoma por encima.",
+  "incluye": [
+   "2 globos de número",
+   "1 base de globos orgánica",
+   "1 globo metalizado"
+  ],
+  "fotos": [
+   "ramo-de-globos-magico-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-edicion-especial",
+  "nombre": "Ramo de globos Edición Especial",
+  "cat": "edad",
+  "precio": 60.1,
+  "desc": "Los números con corona. Para quien ese día manda.",
+  "incluye": [
+   "2 globos de número",
+   "1 base de globos orgánica",
+   "1 globo corona"
+  ],
+  "fotos": [
+   "ramo-de-globos-edicion-especial-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-doble-numero-dulce-pastel",
+  "nombre": "Ramo Dulce Pastel Doble",
+  "cat": "edad",
+  "precio": 57.3,
+  "desc": "Cada número sobre su propia base, con una estrella encima y tonos pastel.",
+  "incluye": [
+   "2 globos de número",
+   "2 globos de estrella",
+   "2 bases de globos",
+   "2 pesas"
+  ],
+  "fotos": [
+   "ramo-doble-numero-dulce-pastel-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "ramo-doble-numero-sencillo",
+  "nombre": "Ramo doble número sencillo",
+  "cat": "edad",
+  "precio": 38.9,
+  "desc": "Los dos números sobre una base de globos. Directo y con mucho color.",
+  "incluye": [
+   "2 globos de número",
+   "1 base de globos",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-doble-numero-sencillo-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-cumpleanos-edad-elegance",
+  "nombre": "Ramo de globos Elegance Doble",
+  "cat": "edad",
+  "precio": 91.8,
+  "desc": "Dos torres: el número arriba, seis globos en medio y una base abajo.",
+  "incluye": [
+   "2 globos de número con helio",
+   "12 globos de látex con helio",
+   "2 bases de globos",
+   "2 pesas"
+  ],
+  "fotos": [
+   "ramo-cumpleanos-edad-elegance-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Oro",
+     "Plata",
+     "Negro",
+     "Rosegold"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-feliz-cumpleanos-selecto",
+  "nombre": "Ramo de globos Feliz Cumpleaños Selecto",
+  "cat": "ramos",
+  "precio": 28.75,
+  "desc": "Dos globos de feliz cumpleaños y tres lisos en el color que elijas.",
+  "incluye": [
+   "2 globos Feliz Cumpleaños con helio",
+   "3 globos de látex lisos con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-feliz-cumpleanos-selecto-1"
+  ],
+  "opciones": [
+   {
+    "n": "Color",
+    "v": [
+     "Oro",
+     "Plata",
+     "Negro"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-kit-royal",
+  "nombre": "Ramo de globos Kit Royal",
+  "cat": "ramos",
+  "precio": 60.25,
+  "desc": "Corona, estrellas y corazón en un ramo dorado de mucha presencia.",
+  "incluye": [
+   "1 globo con forma de corona",
+   "2 globos estrellas de 45 cm",
+   "1 globo corazón de 45 cm",
+   "6 globos de látex",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-kit-royal-1"
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-la-edad-del-capricho",
+  "nombre": "Ramo de globos la edad del capricho",
+  "cat": "edad",
+  "precio": 78.9,
+  "desc": "Los números sobre una base doble y tres corazones que suben por encima.",
+  "incluye": [
+   "2 globos de número",
+   "1 base de globos doble",
+   "3 globos corazón con helio"
+  ],
+  "fotos": [
+   "ramo-de-globos-la-edad-del-capricho-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-cristal-oro-negro-personalizable",
+  "nombre": "Ramo Cristal Oro / Negro personalizable",
+  "cat": "ramos",
+  "precio": 50.05,
+  "desc": "Una burbuja transparente llena de globos y, a su lado, un ramo de seis en los mismos tonos.",
+  "incluye": [
+   "1 burbuja con interior de globos inflada con helio",
+   "6 globos de látex lisos con helio",
+   "2 pesas"
+  ],
+  "fotos": [
+   "ramo-cristal-oro-negro-personalizable-1"
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "ramo-de-globos-inolvidable",
+  "nombre": "Ramo de globos Inolvidable",
+  "cat": "edad",
+  "precio": 47.8,
+  "desc": "Dos números y cuatro cromados en un solo ramo que flota.",
+  "incluye": [
+   "2 globos de número con helio",
+   "4 globos cromados con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-inolvidable-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "kit-futbol",
+  "nombre": "Kit de Globos Fútbol Mundial",
+  "cat": "tematicos",
+  "precio": 43.0,
+  "desc": "La copa, los balones y las estrellas, para la entrada o la mesa de las chuches.",
+  "incluye": [
+   "Kit de globos de fútbol como el de la foto"
+  ],
+  "fotos": [
+   "kit-futbol-1",
+   "kit-futbol-2"
+  ],
+  "desde": true,
+  "precios": {
+   "Mundial 2026": 49.2,
+   "Mundial": 43.0
+  },
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Mundial 2026",
+     "Mundial"
+    ]
+   }
+  ],
+  "sinStock": [
+   "Mundial 2026"
+  ]
+ },
+ {
+  "slug": "ramo-en-escalera-feliz-cumpleanos-tonos-rosa",
+  "nombre": "Ramo Escalera Feliz Cumpleaños Rosa",
+  "cat": "ramos",
+  "precio": 27.9,
+  "desc": "Dos globos con mensaje de cumpleaños y tres lisos, a distintas alturas y en el mismo tono.",
+  "incluye": [
+   "3 globos de látex lisos con helio",
+   "2 globos de Feliz Cumpleaños con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-en-escalera-feliz-cumpleanos-tonos-rosa-1"
+  ],
+  "agotado": true
+ },
+ {
+  "slug": "ramo-feliz-cumpleanos-destellos",
+  "nombre": "Ramo Feliz Cumpleaños Destellos",
+  "cat": "ramos",
+  "precio": 12.95,
+  "desc": "Globos de colores vivos con el mensaje de feliz cumpleaños. Eliges cuántos.",
+  "incluye": [
+   "De 3 a 15 globos de látex con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-feliz-cumpleanos-destellos-1"
+  ],
+  "desde": true,
+  "precios": {
+   "3": 12.95,
+   "6": 23.9,
+   "9": 34.85,
+   "12": 45.8,
+   "15": 56.75
+  },
+  "opciones": [
+   {
+    "n": "Globos",
+    "v": [
+     "3",
+     "6",
+     "9",
+     "12",
+     "15"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-en-escalera-feliz-cumpleanos-tonos-rosegold",
+  "nombre": "Ramo Escalera Feliz Cumpleaños Rosegold",
+  "cat": "ramos",
+  "precio": 27.9,
+  "desc": "Dos globos con mensaje de cumpleaños y tres lisos, a distintas alturas y en el mismo tono.",
+  "incluye": [
+   "3 globos de látex lisos con helio",
+   "2 globos de Feliz Cumpleaños con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-en-escalera-feliz-cumpleanos-tonos-rosegold-1"
+  ]
+ },
+ {
+  "slug": "pack-doble-cumpleanos-animado-rojo",
+  "nombre": "Pack Doble Cumpleaños Animado Rojo",
+  "cat": "edad",
+  "precio": 61.9,
+  "desc": "Los dos números y un ramo de cinco globos a juego, cada uno con su pesa.",
+  "incluye": [
+   "2 globos de número de 86 cm",
+   "3 globos de látex lisos de 30 cm",
+   "2 globos impresos de 45 cm",
+   "3 pesas"
+  ],
+  "fotos": [
+   "pack-doble-cumpleanos-animado-rojo-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "globoom-happy-birthday",
+  "nombre": "Caja GloBOOM Burbuja Happy Birthday",
+  "cat": "cajas",
+  "precio": 28.75,
+  "desc": "Abre la caja y sube una burbuja de cumpleaños. Hay siete modelos.",
+  "incluye": [
+   "1 burbuja temática cumpleaños",
+   "1 pesa",
+   "1 caja con tapa (100 × 50 × 50 cm)"
+  ],
+  "fotos": [
+   "globoom-happy-birthday-1",
+   "globoom-happy-birthday-2",
+   "globoom-happy-birthday-3"
+  ],
+  "opciones": [
+   {
+    "n": "Burbuja",
+    "v": [
+     "Azul y oro",
+     "Cupcakes",
+     "Estrellas",
+     "Fiesta sorpresa",
+     "Rosa y oro",
+     "Unicornio",
+     "Velitas"
+    ]
+   }
+  ],
+  "fotoOpcion": {
+   "Azul y oro": "globoom-happy-birthday-2",
+   "Cupcakes": "globoom-happy-birthday-1",
+   "Estrellas": "globoom-happy-birthday-1",
+   "Fiesta sorpresa": "globoom-happy-birthday-1",
+   "Rosa y oro": "globoom-happy-birthday-1",
+   "Unicornio": "globoom-happy-birthday-1",
+   "Velitas": "globoom-happy-birthday-3"
+  },
+  "sinStock": [
+   "Velitas"
+  ]
+ },
+ {
+  "slug": "pack-doble-cumpleanos-animado-azul",
+  "nombre": "Pack Doble Cumpleaños Animado Azul",
+  "cat": "edad",
+  "precio": 59.9,
+  "desc": "Los dos números y un ramo de cinco globos a juego, cada uno con su pesa.",
+  "incluye": [
+   "2 globos de número de 86 cm",
+   "3 globos de látex lisos de 30 cm",
+   "2 globos impresos de 45 cm",
+   "3 pesas"
+  ],
+  "fotos": [
+   "pack-doble-cumpleanos-animado-azul-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "globoom-happy-birthday-piruleta",
+  "nombre": "Caja GloBOOM Happy Birthday",
+  "cat": "cajas",
+  "precio": 27.0,
+  "desc": "Abre la caja y sube el globo que elijas: tarta, perrito, champagne y más.",
+  "incluye": [
+   "1 globo con forma a elegir",
+   "1 pesa",
+   "1 caja con tapa (100 × 50 × 50 cm)"
+  ],
+  "fotos": [
+   "globoom-happy-birthday-piruleta-1",
+   "globoom-happy-birthday-piruleta-2",
+   "globoom-happy-birthday-piruleta-3",
+   "globoom-happy-birthday-piruleta-4",
+   "globoom-happy-birthday-piruleta-5",
+   "globoom-happy-birthday-piruleta-6",
+   "globoom-happy-birthday-piruleta-7",
+   "globoom-happy-birthday-piruleta-8",
+   "globoom-happy-birthday-piruleta-9",
+   "globoom-happy-birthday-piruleta-10"
+  ],
+  "desde": true,
+  "precios": {
+   "Caramelo": 27.0,
+   "Cupcake": 28.0,
+   "Perrito": 28.0,
+   "Piruleta": 28.0,
+   "Tarta estrellas": 28.0,
+   "Tarta elegante": 30.0,
+   "Tarta chorreante": 28.0,
+   "Cerveza": 28.0,
+   "Whisky": 28.0,
+   "Champagne": 27.0
+  },
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Caramelo",
+     "Cupcake",
+     "Perrito",
+     "Piruleta",
+     "Tarta estrellas",
+     "Tarta elegante",
+     "Tarta chorreante",
+     "Cerveza",
+     "Whisky",
+     "Champagne"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "globo-dedicale-una-cancion",
+  "nombre": "Caja GloBOOM Dedícale una canción",
+  "cat": "cajas",
+  "precio": 35.1,
+  "desc": "Abre la caja y sube una esfera con un código para escuchar la canción que elijas.",
+  "incluye": [
+   "1 globo esfera de 50 cm personalizado con la canción elegida",
+   "1 pesa",
+   "1 caja con tapa (100 × 50 × 50 cm)"
+  ],
+  "fotos": [
+   "globo-dedicale-una-cancion-1",
+   "globo-dedicale-una-cancion-2"
+  ],
+  "desde": true,
+  "precios": {
+   "Arcoiris": 35.1,
+   "Azul pastel": 35.1,
+   "Degradado": 35.1,
+   "Marmolado azul": 35.1,
+   "Marmolado rosa": 36.1,
+   "Negro": 36.1,
+   "Plata": 37.1,
+   "Oro": 37.1,
+   "Rojo": 35.1,
+   "Rosa": 35.1,
+   "Rosegold": 35.1
+  },
+  "opciones": [
+   {
+    "n": "Color",
+    "v": [
+     "Arcoiris",
+     "Azul pastel",
+     "Degradado",
+     "Marmolado azul",
+     "Marmolado rosa",
+     "Negro",
+     "Plata",
+     "Oro",
+     "Rojo",
+     "Rosa",
+     "Rosegold"
+    ]
+   }
+  ],
+  "fotoOpcion": {
+   "Arcoiris": "globo-dedicale-una-cancion-1",
+   "Azul pastel": "globo-dedicale-una-cancion-2",
+   "Degradado": "globo-dedicale-una-cancion-1",
+   "Marmolado azul": "globo-dedicale-una-cancion-1",
+   "Marmolado rosa": "globo-dedicale-una-cancion-1",
+   "Negro": "globo-dedicale-una-cancion-1",
+   "Plata": "globo-dedicale-una-cancion-1",
+   "Oro": "globo-dedicale-una-cancion-1",
+   "Rojo": "globo-dedicale-una-cancion-1",
+   "Rosa": "globo-dedicale-una-cancion-1",
+   "Rosegold": "globo-dedicale-una-cancion-1"
+  },
+  "texto": "La canción que quieres dedicarle"
+ },
+ {
+  "slug": "ramo-de-globos-la-edad-de-la-perfeccion",
+  "nombre": "Ramo de globos la edad de la perfección",
+  "cat": "edad",
+  "precio": 73.55,
+  "desc": "Una botella flotando, estrellas y los números sobre su base.",
+  "incluye": [
+   "2 globos de número",
+   "1 base de globos",
+   "1 globo de estrella",
+   "1 globo con forma de botella con helio",
+   "3 globos estrella con helio",
+   "3 globos de látex con helio"
+  ],
+  "fotos": [
+   "ramo-de-globos-la-edad-de-la-perfeccion-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Oro",
+     "Plata",
+     "Negro",
+     "Rosegold"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-feliz-cumpleanos-elegance",
+  "nombre": "Ramo Feliz Cumpleaños Elegance",
+  "cat": "ramos",
+  "precio": 12.95,
+  "desc": "Oro, plata y negro con el mensaje de feliz cumpleaños. De 3 a 15 globos.",
+  "incluye": [
+   "De 3 a 15 globos de látex con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-feliz-cumpleanos-elegance-1"
+  ],
+  "desde": true,
+  "precios": {
+   "3": 12.95,
+   "4": 16.6,
+   "5": 20.25,
+   "6": 23.9,
+   "7": 27.55,
+   "8": 31.2,
+   "9": 34.85,
+   "10": 38.5,
+   "11": 42.15,
+   "12": 45.8,
+   "13": 49.45,
+   "14": 53.1,
+   "15": 56.75
+  },
+  "opciones": [
+   {
+    "n": "Globos",
+    "v": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "pack-doble-cumpleanos-animado-plata",
+  "nombre": "Pack Doble Cumpleaños Animado Plata",
+  "cat": "edad",
+  "precio": 59.9,
+  "desc": "Los dos números y un ramo de cinco globos a juego, cada uno con su pesa.",
+  "incluye": [
+   "2 globos de número de 86 cm",
+   "3 globos de látex lisos de 30 cm",
+   "2 globos impresos de 45 cm",
+   "3 pesas"
+  ],
+  "fotos": [
+   "pack-doble-cumpleanos-animado-plata-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-cristal-azul-blanco-personalizado",
+  "nombre": "Ramo Cristal Azul / Blanco personalizable",
+  "cat": "ramos",
+  "precio": 50.05,
+  "desc": "Una burbuja transparente llena de globos y, a su lado, un ramo de seis en los mismos tonos.",
+  "incluye": [
+   "1 burbuja con interior de globos inflada con helio",
+   "6 globos de látex lisos con helio",
+   "2 pesas"
+  ],
+  "fotos": [
+   "ramo-cristal-azul-blanco-personalizado-1"
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "pack-doble-cumpleanos-animado-verde",
+  "nombre": "Pack Doble Cumpleaños Animado Verde",
+  "cat": "edad",
+  "precio": 60.95,
+  "desc": "Los dos números y un ramo de cinco globos a juego, cada uno con su pesa.",
+  "incluye": [
+   "2 globos de número de 86 cm",
+   "3 globos de látex lisos de 30 cm",
+   "2 globos impresos de 45 cm",
+   "3 pesas"
+  ],
+  "fotos": [
+   "pack-doble-cumpleanos-animado-verde-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-especial",
+  "nombre": "Ramo de globos Especial",
+  "cat": "ramos",
+  "precio": 63.1,
+  "desc": "Burbujas con confeti y globos lisos en tonos rosa, blanco y rosegold.",
+  "incluye": [],
+  "fotos": [
+   "ramo-de-globos-especial-1"
+  ]
+ },
+ {
+  "slug": "ramo-celebracion-brindemos",
+  "nombre": "Ramo de globos Sigma Botella",
+  "cat": "ramos",
+  "precio": 37.5,
+  "desc": "Una botella o una jarra gigante sobre un ramo de globos. Para brindar.",
+  "incluye": [
+   "1 globo grande con forma",
+   "6 globos de látex",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-celebracion-brindemos-1",
+   "ramo-celebracion-brindemos-2",
+   "ramo-celebracion-brindemos-3"
+  ],
+  "desde": true,
+  "precios": {
+   "Champagne": 37.5,
+   "Whisky": 38.5,
+   "Jarra de cerveza": 38.5
+  },
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Champagne",
+     "Whisky",
+     "Jarra de cerveza"
+    ]
+   }
+  ],
+  "fotoOpcion": {
+   "Champagne": "ramo-celebracion-brindemos-1",
+   "Whisky": "ramo-celebracion-brindemos-3",
+   "Jarra de cerveza": "ramo-celebracion-brindemos-2"
+  }
+ },
+ {
+  "slug": "ramo-estrellitas-magicas",
+  "nombre": "Ramo Estrellitas mágicas",
+  "cat": "ramos",
+  "precio": 12.95,
+  "desc": "Globos transparentes con estrellitas blancas. Ligero y muy fotogénico.",
+  "incluye": [
+   "De 3 a 15 globos de látex transparentes con estrellitas blancas"
+  ],
+  "fotos": [
+   "ramo-estrellitas-magicas-1"
+  ],
+  "desde": true,
+  "precios": {
+   "3": 12.95,
+   "6": 23.9,
+   "9": 34.85,
+   "12": 45.8,
+   "15": 56.75
+  },
+  "opciones": [
+   {
+    "n": "Globos",
+    "v": [
+     "3",
+     "6",
+     "9",
+     "12",
+     "15"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-internacional",
+  "nombre": "Ramo de globos Internacional",
+  "cat": "ramos",
+  "precio": 94.45,
+  "desc": "Un arreglo ancho y bajo, con botella y una estrella que lleva tu frase.",
+  "incluye": [
+   "1 base de globos de entre 1,20 y 1,50 m de ancho",
+   "1 globo estrella con la frase que quieras",
+   "1 globo con forma de botella",
+   "1 globo esfera o burbuja"
+  ],
+  "fotos": [
+   "ramo-de-globos-internacional-1"
+  ],
+  "desde": true,
+  "precios": {
+   "Azul": 94.45,
+   "Degradado": 94.45,
+   "Lila": 94.45,
+   "Marmolado azul": 94.45,
+   "Marmolado rosa": 95.45,
+   "Menta": 94.45,
+   "Negro": 95.45,
+   "Oro": 94.45,
+   "Plata": 94.45,
+   "Rainbow": 94.45,
+   "Rojo": 94.45,
+   "Rosa": 94.45,
+   "Rosegold": 94.45,
+   "Verde": 94.45
+  },
+  "opciones": [
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Degradado",
+     "Lila",
+     "Marmolado azul",
+     "Marmolado rosa",
+     "Menta",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rainbow",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Verde"
+    ]
+   }
+  ],
+  "sinStock": [
+   "Lila",
+   "Menta",
+   "Verde"
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "ramo-inicial-blinding",
+  "nombre": "Ramo Inicial Blinding",
+  "cat": "ramos",
+  "precio": 101.75,
+  "desc": "La inicial de su nombre, grande, con un ramo de helio y una burbuja con confeti.",
+  "incluye": [
+   "1 letra de 86 cm",
+   "6 globos con helio",
+   "1 burbuja transparente con confeti",
+   "1 base orgánica de globos"
+  ],
+  "fotos": [
+   "ramo-inicial-blinding-1"
+  ],
+  "texto": "La inicial y el mensaje"
+ },
+ {
+  "slug": "guirnalda-mon-petit",
+  "nombre": "Guirnalda Mon Petit",
+  "cat": "decoracion",
+  "precio": 120.0,
+  "desc": "Una guirnalda de globos con flecos, lista para colgar encima de la mesa.",
+  "incluye": [
+   "1 guirnalda orgánica de globos de 1 m",
+   "Flecos colgantes de papel de seda",
+   "2 ganchos adhesivos para la pared"
+  ],
+  "fotos": [
+   "guirnalda-mon-petit-1",
+   "guirnalda-mon-petit-2"
+  ]
+ },
+ {
+  "slug": "ramo-cristal-multicolor-personalizado",
+  "nombre": "Ramo Cristal multicolor personalizable",
+  "cat": "ramos",
+  "precio": 50.05,
+  "desc": "Una burbuja transparente llena de globos y, a su lado, un ramo de seis en los mismos tonos.",
+  "incluye": [
+   "1 burbuja con interior de globos inflada con helio personalizable",
+   "6 globos de látex lisos con helio",
+   "2 pesas"
+  ],
+  "fotos": [
+   "ramo-cristal-multicolor-personalizado-1"
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "ramo-en-escalera-happy-birthday-tonos-verdes",
+  "nombre": "Ramo Escalera Happy Birthday Verde",
+  "cat": "ramos",
+  "precio": 27.9,
+  "desc": "Dos globos con mensaje de cumpleaños y tres lisos, a distintas alturas y en el mismo tono.",
+  "incluye": [
+   "3 globos de látex lisos con helio",
+   "2 globos de Feliz Cumpleaños con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-en-escalera-happy-birthday-tonos-verdes-1"
+  ]
+ },
+ {
+  "slug": "pack-doble-cumpleanos-animado-rosa",
+  "nombre": "Pack Doble Cumpleaños Animado Rosa",
+  "cat": "edad",
+  "precio": 59.9,
+  "desc": "Los dos números y un ramo de cinco globos a juego, cada uno con su pesa.",
+  "incluye": [
+   "2 globos de número de 86 cm",
+   "3 globos de látex lisos de 30 cm",
+   "2 globos impresos de 45 cm",
+   "3 pesas"
+  ],
+  "fotos": [
+   "pack-doble-cumpleanos-animado-rosa-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  ],
+  "agotado": true
+ },
+ {
+  "slug": "ramo-en-escalera-feliz-cumpleanos-tonos-azules",
+  "nombre": "Ramo Escalera Feliz Cumpleaños Azul",
+  "cat": "ramos",
+  "precio": 27.9,
+  "desc": "Dos globos con mensaje de cumpleaños y tres lisos, a distintas alturas y en el mismo tono.",
+  "incluye": [
+   "2 globos de Feliz Cumpleaños con helio",
+   "3 globos de látex lisos con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-en-escalera-feliz-cumpleanos-tonos-azules-1"
+  ]
+ },
+ {
+  "slug": "pack-doble-cumpleanos-animado-rainbow",
+  "nombre": "Pack Doble Cumpleaños Animado Rainbow",
+  "cat": "edad",
+  "precio": 59.9,
+  "desc": "Los dos números y un ramo de cinco globos a juego, cada uno con su pesa.",
+  "incluye": [
+   "2 globos de número de 86 cm",
+   "3 globos de látex lisos de 30 cm",
+   "2 globos impresos de 45 cm",
+   "3 pesas"
+  ],
+  "fotos": [
+   "pack-doble-cumpleanos-animado-rainbow-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-cristal-rosa-blanco-personalizado",
+  "nombre": "Ramo Cristal Rosa / Blanco personalizable",
+  "cat": "ramos",
+  "precio": 50.05,
+  "desc": "Una burbuja transparente llena de globos y, a su lado, un ramo de seis en los mismos tonos.",
+  "incluye": [
+   "1 burbuja con interior de globos inflada con helio personalizable",
+   "6 globos de látex lisos con helio",
+   "2 pesas"
+  ],
+  "fotos": [
+   "ramo-cristal-rosa-blanco-personalizado-1"
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "ramo-en-escalera-happy-birthday-tonos-turquesa",
+  "nombre": "Ramo Escalera Happy Birthday Turquesa",
+  "cat": "ramos",
+  "precio": 27.9,
+  "desc": "Dos globos con mensaje de cumpleaños y tres lisos, a distintas alturas y en el mismo tono.",
+  "incluye": [
+   "3 globos de látex lisos con helio",
+   "2 globos de Feliz Cumpleaños con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-en-escalera-happy-birthday-tonos-turquesa-1"
+  ]
+ },
+ {
+  "slug": "arreglo-edad-futbol",
+  "nombre": "Arreglo Edad Fútbol",
+  "cat": "tematicos",
+  "precio": 67.55,
+  "desc": "Una torre con balones, la edad y el color que elijas para los números.",
+  "incluye": [
+   "2 globos de número",
+   "5 globos de látex con helio",
+   "2 globos de fútbol con helio",
+   "1 base orgánica con un globo de fútbol",
+   "1 pesa"
+  ],
+  "fotos": [
+   "arreglo-edad-futbol-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa pastel",
+     "Rosegold",
+     "Verde mate",
+     "Verde oliva",
+     "Turquesa"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "arreglo-arrebol-doble-numero",
+  "nombre": "Ramo Arrebol Número Doble",
+  "cat": "edad",
+  "precio": 91.2,
+  "desc": "Dos torres con burbuja: dentro del conjunto va el nombre que elijas.",
+  "incluye": [
+   "2 globos de número",
+   "2 globos burbuja personalizables con el nombre que elijas",
+   "2 bases orgánicas de globos (incluye pesa)"
+  ],
+  "fotos": [
+   "arreglo-arrebol-doble-numero-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa pastel",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "pack-doble-cumpleanos-animado-lila",
+  "nombre": "Pack Doble Cumpleaños Animado Lila",
+  "cat": "edad",
+  "precio": 59.9,
+  "desc": "Los dos números y un ramo de cinco globos a juego, cada uno con su pesa.",
+  "incluye": [
+   "2 globos de número de 86 cm",
+   "3 globos de látex lisos de 30 cm",
+   "2 globos impresos de 45 cm",
+   "3 pesas"
+  ],
+  "fotos": [
+   "pack-doble-cumpleanos-animado-lila-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-estrellas-deslumbrantes",
+  "nombre": "Ramo Estrellas Gigantes",
+  "cat": "ramos",
+  "precio": 54.5,
+  "desc": "Estrellas de 81 cm, mucho más grandes de lo habitual. Eliges cuántas.",
+  "incluye": [
+   "De 3 a 10 estrellas gigantes de 81 cm con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-estrellas-deslumbrantes-1"
+  ],
+  "desde": true,
+  "precios": {
+   "3": 54.5,
+   "4": 72.0,
+   "5": 89.5,
+   "6": 107.0,
+   "7": 124.5,
+   "8": 142.0,
+   "9": 159.5,
+   "10": 177.0
+  },
+  "opciones": [
+   {
+    "n": "Globos",
+    "v": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-deluxe-cromado-oro",
+  "nombre": "Ramo Edad Luxury",
+  "cat": "edad",
+  "precio": 90.6,
+  "desc": "Dos torres con número, seis cromados y base cada una.",
+  "incluye": [
+   "2 globos de número con helio",
+   "2 bases de globos",
+   "12 globos de látex con helio"
+  ],
+  "fotos": [
+   "ramo-deluxe-cromado-oro-1",
+   "ramo-deluxe-cromado-oro-2"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Fucsia",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-la-edad-fantastica",
+  "nombre": "Ramo de globos la edad fantástica",
+  "cat": "edad",
+  "precio": 56.35,
+  "desc": "Los números sobre una base de globos y dos corazones personalizados.",
+  "incluye": [
+   "2 globos de número",
+   "1 base de globos",
+   "2 globos de 45 cm personalizados",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-la-edad-fantastica-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "ramo-esferas-fantasticas",
+  "nombre": "Ramo Esferas Fantásticas",
+  "cat": "ramos",
+  "precio": 42.5,
+  "desc": "Esferas metalizadas perfectas, escalonadas. Eliges cuántas y el color.",
+  "incluye": [
+   "De 3 a 10 globos esfera con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-esferas-fantasticas-1",
+   "ramo-esferas-fantasticas-2"
+  ],
+  "desde": true,
+  "precios": {
+   "3|Rojo": 42.5,
+   "3|Oro": 42.5,
+   "4|Rojo": 56.0,
+   "4|Oro": 56.0,
+   "5|Rojo": 69.5,
+   "5|Oro": 69.5,
+   "6|Rojo": 83.0,
+   "6|Oro": 83.0,
+   "7|Rojo": 96.5,
+   "7|Oro": 96.5,
+   "8|Rojo": 110.0,
+   "8|Oro": 110.0,
+   "9|Rojo": 123.5,
+   "9|Oro": 123.5,
+   "10|Rojo": 137.0,
+   "10|Oro": 137.0
+  },
+  "opciones": [
+   {
+    "n": "Globos",
+    "v": [
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Rojo",
+     "Oro"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "pack-doble-cumpleanos-animado-negro",
+  "nombre": "Pack Doble Cumpleaños Animado Negro",
+  "cat": "edad",
+  "precio": 59.9,
+  "desc": "Los dos números y un ramo de cinco globos a juego, cada uno con su pesa.",
+  "incluye": [
+   "2 globos de número de 86 cm",
+   "3 globos de látex lisos de 30 cm",
+   "2 globos impresos de 45 cm",
+   "3 pesas"
+  ],
+  "fotos": [
+   "pack-doble-cumpleanos-animado-negro-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "pack-doble-cumpleanos-animado-fucsia",
+  "nombre": "Pack Doble Cumpleaños Animado Fucsia",
+  "cat": "edad",
+  "precio": 60.95,
+  "desc": "Los dos números y un ramo de cinco globos a juego, cada uno con su pesa.",
+  "incluye": [
+   "2 globos de número de 86 cm",
+   "3 globos de látex lisos de 30 cm",
+   "2 globos impresos de 45 cm",
+   "3 pesas"
+  ],
+  "fotos": [
+   "pack-doble-cumpleanos-animado-fucsia-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "pack-doble-cumpleanos-animado-turquesa",
+  "nombre": "Pack Doble Cumpleaños Animado Turquesa",
+  "cat": "edad",
+  "precio": 59.9,
+  "desc": "Los dos números y un ramo de cinco globos a juego, cada uno con su pesa.",
+  "incluye": [
+   "2 globos de número de 86 cm",
+   "3 globos de látex lisos de 30 cm",
+   "2 globos impresos de 45 cm",
+   "3 pesas"
+  ],
+  "fotos": [
+   "pack-doble-cumpleanos-animado-turquesa-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-pizpireta",
+  "nombre": "Ramo de globos Pizpireta",
+  "cat": "ramos",
+  "precio": 114.0,
+  "desc": "Un globo gigante arriba, esferas espejadas y burbujas transparentes. Eliges los tonos.",
+  "incluye": [
+   "1 globo gigante de 60 cm",
+   "4 esferas de 40 cm",
+   "2 burbujas transparentes de 45 cm",
+   "1 base de globos a juego"
+  ],
+  "fotos": [
+   "ramo-de-globos-pizpireta-1",
+   "ramo-de-globos-pizpireta-2"
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "ramo-de-globos-protagonista",
+  "nombre": "Ramo de globos Protagonista",
+  "cat": "ramos",
+  "precio": 98.0,
+  "desc": "Un globo gigante con tu frase, rodeado de estrellas y esferas.",
+  "incluye": [
+   "1 globo gigante de 60 cm con tu frase en vinilo",
+   "4 estrellas metalizadas",
+   "3 esferas con acabado espejo",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-protagonista-1",
+   "ramo-de-globos-protagonista-2"
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "ramo-de-globos-quimera",
+  "nombre": "Ramo de globos Quimera",
+  "cat": "edad",
+  "precio": 213.0,
+  "desc": "Dos torres con números gigantes, estrellas y burbujas. El más imponente de los de edad.",
+  "incluye": [
+   "2 números gigantes",
+   "Globos de látex, estrellas y burbujas transparentes",
+   "2 bases de globos"
+  ],
+  "fotos": [
+   "ramo-de-globos-quimera-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa pastel",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-susurro",
+  "nombre": "Ramo de globos Susurro",
+  "cat": "ramos",
+  "precio": 175.0,
+  "desc": "Las letras HAPPY BDAY sobre una base densa y una burbuja con su nombre.",
+  "incluye": [
+   "Letras gigantes «HAPPY BDAY» en plata",
+   "1 burbuja con el nombre y tu felicitación",
+   "1 base de globos de distintos tamaños"
+  ],
+  "fotos": [
+   "ramo-de-globos-susurro-1"
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "ramo-en-escalera-happy-birthday-tonos-rojos",
+  "nombre": "Ramo Escalera Happy Birthday Rojo",
+  "cat": "ramos",
+  "precio": 27.9,
+  "desc": "Dos globos con mensaje de cumpleaños y tres lisos, a distintas alturas y en el mismo tono.",
+  "incluye": [
+   "3 globos de látex lisos con helio",
+   "2 globos de Happy Birthday con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-en-escalera-happy-birthday-tonos-rojos-1"
+  ]
+ },
+ {
+  "slug": "ramo-edad-harry-potter",
+  "nombre": "Ramo de globos Sigma Edad Harry Potter",
+  "cat": "tematicos",
+  "precio": 37.9,
+  "desc": "La edad arriba y seis globos del mundo mágico debajo.",
+  "incluye": [
+   "1 globo de número",
+   "6 globos de látex",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-edad-harry-potter-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa pastel",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-universo-brillante",
+  "nombre": "Ramo de globos Universo Brillante",
+  "cat": "edad",
+  "precio": 56.15,
+  "desc": "Los números enlazados sobre una base cromada, con una estrella que lleva su nombre.",
+  "incluye": [
+   "2 globos de número",
+   "3 globos de látex lisos cromados de 30 cm con helio",
+   "1 base de globos de látex lisos cromados",
+   "1 estrella personalizable"
+  ],
+  "fotos": [
+   "ramo-de-globos-universo-brillante-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "ramo-en-escalera-feliz-cumpleanos-tonos-lila",
+  "nombre": "Ramo Escalera Feliz Cumpleaños Lila",
+  "cat": "ramos",
+  "precio": 27.9,
+  "desc": "Dos globos con mensaje de cumpleaños y tres lisos, a distintas alturas y en el mismo tono.",
+  "incluye": [
+   "3 globos de látex lisos con helio",
+   "2 globos de Feliz Cumpleaños con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-en-escalera-feliz-cumpleanos-tonos-lila-1"
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-avion",
+  "nombre": "Ramo de globos Sigma Avión Cumpleaños",
+  "cat": "tematicos",
+  "precio": 37.9,
+  "desc": "Un avión sobre seis globos de feliz cumpleaños.",
+  "incluye": [
+   "1 globo grande con forma",
+   "6 globos de látex",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-avion-1",
+   "ramo-de-globos-avion-2"
+  ],
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Avión",
+     "Avión antiguo"
+    ]
+   }
+  ],
+  "sinStock": [
+   "Avión antiguo"
+  ]
+ },
+ {
+  "slug": "pack-doble-cumpleanos-animado",
+  "nombre": "Pack Doble Cumpleaños Animado",
+  "cat": "edad",
+  "precio": 61.9,
+  "desc": "Los dos números y un ramo de cinco globos a juego. Eliges el color.",
+  "incluye": [
+   "2 globos de número de 86 cm",
+   "3 globos de látex lisos de 30 cm",
+   "2 globos impresos de 45 cm",
+   "3 pesas"
+  ],
+  "fotos": [
+   "pack-doble-cumpleanos-animado-1",
+   "pack-doble-cumpleanos-animado-2",
+   "pack-doble-cumpleanos-animado-3",
+   "pack-doble-cumpleanos-animado-4",
+   "pack-doble-cumpleanos-animado-5",
+   "pack-doble-cumpleanos-animado-6",
+   "pack-doble-cumpleanos-animado-7",
+   "pack-doble-cumpleanos-animado-8",
+   "pack-doble-cumpleanos-animado-9",
+   "pack-doble-cumpleanos-animado-10",
+   "pack-doble-cumpleanos-animado-11",
+   "pack-doble-cumpleanos-animado-12",
+   "pack-doble-cumpleanos-animado-13"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Rainbow",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-arrebol-feliz-cumpleanos",
+  "nombre": "Ramo Arrebol Feliz Cumpleaños Tarta Chorreante",
+  "cat": "ramos",
+  "precio": 38.0,
+  "desc": "Torre con una tarta o una bebida arriba y una burbuja con su nombre.",
+  "incluye": [
+   "1 globo con forma",
+   "1 globo burbuja personalizable con el nombre que elijas",
+   "1 base orgánica de globos (incluye pesa)"
+  ],
+  "fotos": [
+   "ramo-arrebol-feliz-cumpleanos-1"
+  ],
+  "desde": true,
+  "precios": {
+   "Tarta": 39.0,
+   "Tarta happy": 39.0,
+   "Jarra de cerveza": 39.0,
+   "Champagne": 38.0,
+   "Whisky": 39.0
+  },
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Tarta",
+     "Tarta happy",
+     "Jarra de cerveza",
+     "Champagne",
+     "Whisky"
+    ]
+   }
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "ramo-en-escalera-feliz-cumpleanos-tonos-multicolor",
+  "nombre": "Ramo Escalera Happy Birthday Multicolor",
+  "cat": "ramos",
+  "precio": 27.9,
+  "desc": "Dos globos con mensaje de cumpleaños y tres lisos, a distintas alturas y en el mismo tono.",
+  "incluye": [
+   "3 globos de látex lisos con helio",
+   "2 globos de Happy Birthday con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-en-escalera-feliz-cumpleanos-tonos-multicolor-1"
+  ]
+ },
+ {
+  "slug": "arreglo-edad-baloncesto",
+  "nombre": "Arreglo Edad Baloncesto",
+  "cat": "tematicos",
+  "precio": 94.55,
+  "desc": "Balones de baloncesto, la edad y cinco globos por encima.",
+  "incluye": [
+   "2 globos de número",
+   "5 globos de látex con helio",
+   "2 globos de baloncesto con helio",
+   "1 base orgánica con un globo de baloncesto",
+   "1 pesa"
+  ],
+  "fotos": [
+   "arreglo-edad-baloncesto-1",
+   "arreglo-edad-baloncesto-2"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "pack-doble-cumpleanos-animado-oro",
+  "nombre": "Pack Doble Cumpleaños Animado Oro",
+  "cat": "edad",
+  "precio": 59.9,
+  "desc": "Los dos números y un ramo de cinco globos a juego, cada uno con su pesa.",
+  "incluye": [
+   "2 globos de número de 86 cm",
+   "3 globos de látex lisos de 30 cm",
+   "2 globos impresos de 45 cm",
+   "3 pesas"
+  ],
+  "fotos": [
+   "pack-doble-cumpleanos-animado-oro-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-en-escalera-happy-birthday-tonos-negros",
+  "nombre": "Ramo Escalera Happy Birthday Negro",
+  "cat": "ramos",
+  "precio": 27.9,
+  "desc": "Dos globos con mensaje de cumpleaños y tres lisos, a distintas alturas y en el mismo tono.",
+  "incluye": [
+   "3 globos de látex lisos con helio",
+   "2 globos de Feliz Cumpleaños con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-en-escalera-happy-birthday-tonos-negros-1"
+  ]
+ },
+ {
+  "slug": "ramo-en-escalera-feliz-cumpleanos-tonos-plata",
+  "nombre": "Ramo Escalera Feliz Cumpleaños Plata",
+  "cat": "ramos",
+  "precio": 27.9,
+  "desc": "Dos globos con mensaje de cumpleaños y tres lisos, a distintas alturas y en el mismo tono.",
+  "incluye": [
+   "3 globos de látex lisos con helio",
+   "2 globos de Feliz Cumpleaños con helio",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-en-escalera-feliz-cumpleanos-tonos-plata-1"
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-esfera-futbol",
+  "nombre": "Ramo de globos Sigma Fútbol",
+  "cat": "tematicos",
+  "precio": 35.9,
+  "desc": "Balón, copa, camiseta o escudo sobre seis globos de látex.",
+  "incluye": [
+   "1 globo grande con forma",
+   "6 globos de látex",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-esfera-futbol-1",
+   "ramo-de-globos-esfera-futbol-2",
+   "ramo-de-globos-esfera-futbol-3",
+   "ramo-de-globos-esfera-futbol-4",
+   "ramo-de-globos-esfera-futbol-5",
+   "ramo-de-globos-esfera-futbol-6",
+   "ramo-de-globos-esfera-futbol-7"
+  ],
+  "desde": true,
+  "precios": {
+   "Balón": 37.9,
+   "Copa Champions": 37.9,
+   "Copa del Mundo": 36.9,
+   "Camiseta Real Madrid": 37.9,
+   "Camiseta FC Barcelona": 37.9,
+   "Camiseta blanca": 35.9,
+   "Escudo Real Madrid": 38.9,
+   "Escudo Atlético de Madrid": 37.9
+  },
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Balón",
+     "Copa Champions",
+     "Copa del Mundo",
+     "Camiseta Real Madrid",
+     "Camiseta FC Barcelona",
+     "Camiseta blanca",
+     "Escudo Real Madrid",
+     "Escudo Atlético de Madrid"
+    ]
+   }
+  ],
+  "fotoOpcion": {
+   "Balón": "ramo-de-globos-esfera-futbol-1",
+   "Copa Champions": "ramo-de-globos-esfera-futbol-2",
+   "Copa del Mundo": "ramo-de-globos-esfera-futbol-7",
+   "Camiseta Real Madrid": "ramo-de-globos-esfera-futbol-3",
+   "Camiseta FC Barcelona": "ramo-de-globos-esfera-futbol-4",
+   "Camiseta blanca": "ramo-de-globos-esfera-futbol-5",
+   "Escudo Real Madrid": "ramo-de-globos-esfera-futbol-1",
+   "Escudo Atlético de Madrid": "ramo-de-globos-esfera-futbol-1"
+  }
+ },
+ {
+  "slug": "ramo-de-globos-harry-potter",
+  "nombre": "Ramo de globos Sigma Harry Potter",
+  "cat": "tematicos",
+  "precio": 38.9,
+  "desc": "El mago más famoso sobre un ramo de globos de látex.",
+  "incluye": [
+   "1 globo grande con forma",
+   "6 globos de látex",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-harry-potter-1",
+   "ramo-de-globos-harry-potter-2"
+  ],
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Harry Potter",
+     "Hogwarts"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-edicion-especial-mundial",
+  "nombre": "Ramo de globos Edición Especial Mundial",
+  "cat": "tematicos",
+  "precio": 61.1,
+  "desc": "Los números, un balón de fútbol y una base de globos a juego.",
+  "incluye": [
+   "2 globos de número",
+   "1 base de globos orgánica",
+   "1 globo corona"
+  ],
+  "fotos": [
+   "ramo-de-globos-edicion-especial-mundial-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Blanco",
+     "Crema",
+     "Degradado",
+     "Fucsia",
+     "Gummy",
+     "Lila",
+     "Negro",
+     "Oro",
+     "Plata",
+     "Rojo",
+     "Rosa",
+     "Rosegold",
+     "Turquesa",
+     "Verde mate",
+     "Verde oliva"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-arrebol-futbol",
+  "nombre": "Ramo Arrebol Fútbol",
+  "cat": "tematicos",
+  "precio": 43.0,
+  "desc": "Torre con copa, camiseta o escudo y un globo personalizado con su nombre.",
+  "incluye": [
+   "1 globo con forma",
+   "1 globo burbuja personalizable con el nombre que elijas",
+   "1 base orgánica de globos (incluye pesa)"
+  ],
+  "fotos": [
+   "ramo-arrebol-futbol-1",
+   "ramo-arrebol-futbol-2",
+   "ramo-arrebol-futbol-3",
+   "ramo-arrebol-futbol-4",
+   "ramo-arrebol-futbol-5",
+   "ramo-arrebol-futbol-6",
+   "ramo-arrebol-futbol-7",
+   "ramo-arrebol-futbol-8"
+  ],
+  "desde": true,
+  "precios": {
+   "Copa Champions": 45.0,
+   "Copa del Mundo": 44.0,
+   "Camiseta Real Madrid": 45.0,
+   "Camiseta FC Barcelona": 45.0,
+   "Camiseta blanca": 43.0,
+   "Escudo Real Madrid": 46.0,
+   "Escudo Atlético de Madrid": 45.0
+  },
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Copa Champions",
+     "Copa del Mundo",
+     "Camiseta Real Madrid",
+     "Camiseta FC Barcelona",
+     "Camiseta blanca",
+     "Escudo Real Madrid",
+     "Escudo Atlético de Madrid"
+    ]
+   }
+  ],
+  "fotoOpcion": {
+   "Copa Champions": "ramo-arrebol-futbol-1",
+   "Copa del Mundo": "ramo-arrebol-futbol-2",
+   "Camiseta Real Madrid": "ramo-arrebol-futbol-4",
+   "Camiseta FC Barcelona": "ramo-arrebol-futbol-6",
+   "Camiseta blanca": "ramo-arrebol-futbol-7",
+   "Escudo Real Madrid": "ramo-arrebol-futbol-3",
+   "Escudo Atlético de Madrid": "ramo-arrebol-futbol-1"
+  },
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "ramo-arrebol-tarta-happy",
+  "nombre": "Ramo Arrebol Happy Birthday",
+  "cat": "ramos",
+  "precio": 41.5,
+  "desc": "Torre con la figura que elijas y una burbuja con su nombre.",
+  "incluye": [
+   "1 globo con forma",
+   "1 globo burbuja personalizable con el nombre que elijas",
+   "1 base orgánica de globos (incluye pesa)"
+  ],
+  "fotos": [
+   "ramo-arrebol-tarta-happy-1",
+   "ramo-arrebol-tarta-happy-2",
+   "ramo-arrebol-tarta-happy-3",
+   "ramo-arrebol-tarta-happy-4"
+  ],
+  "desde": true,
+  "precios": {
+   "Caramelo": 41.5,
+   "Cupcake": 42.5,
+   "Perrito": 41.5,
+   "Piruleta": 42.5,
+   "Tarta estrellas": 42.5,
+   "Tarta elegante": 44.5,
+   "Tarta chorreante": 42.5,
+   "Tarta happy": 42.5,
+   "Champagne": 41.5,
+   "Whisky": 42.5,
+   "Jarra de cerveza": 42.5
+  },
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Caramelo",
+     "Cupcake",
+     "Perrito",
+     "Piruleta",
+     "Tarta estrellas",
+     "Tarta elegante",
+     "Tarta chorreante",
+     "Tarta happy",
+     "Champagne",
+     "Whisky",
+     "Jarra de cerveza"
+    ]
+   }
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "pack-doble-cumpleanos-animado-crema",
+  "nombre": "Pack Doble Cumpleaños Animado Crema mate",
+  "cat": "edad",
+  "precio": 59.9,
+  "desc": "Los dos números y un ramo de cinco globos a juego, cada uno con su pesa.",
+  "incluye": [
+   "2 globos de número de 86 cm",
+   "3 globos de látex lisos de 30 cm",
+   "2 globos impresos de 45 cm",
+   "3 pesas"
+  ],
+  "fotos": [
+   "pack-doble-cumpleanos-animado-crema-1"
+  ],
+  "opciones": [
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   },
+   {
+    "n": "numero",
+    "v": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-celebremos-feliz-cumpleanos",
+  "nombre": "Ramo de globos Sigma Botella Cumpleaños",
+  "cat": "ramos",
+  "precio": 33.5,
+  "desc": "La botella gigante sobre seis globos de feliz cumpleaños de colores.",
+  "incluye": [
+   "1 globo grande con forma",
+   "6 globos de látex",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-celebremos-feliz-cumpleanos-1"
+  ],
+  "desde": true,
+  "precios": {
+   "Champagne": 37.5,
+   "Whisky": 38.5,
+   "Cerveza": 33.5
+  },
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Champagne",
+     "Whisky",
+     "Cerveza"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-moto-de-carreras",
+  "nombre": "Ramo de globos Sigma Moto Cumpleaños",
+  "cat": "tematicos",
+  "precio": 37.9,
+  "desc": "Una moto de carreras sobre seis globos de feliz cumpleaños. Eliges el color.",
+  "incluye": [
+   "1 globo grande con forma",
+   "6 globos de látex",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-moto-de-carreras-1",
+   "ramo-de-globos-moto-de-carreras-2",
+   "ramo-de-globos-moto-de-carreras-3"
+  ],
+  "opciones": [
+   {
+    "n": "Color",
+    "v": [
+     "Azul",
+     "Naranja",
+     "Negro"
+    ]
+   }
+  ],
+  "fotoOpcion": {
+   "Azul": "ramo-de-globos-moto-de-carreras-3",
+   "Naranja": "ramo-de-globos-moto-de-carreras-1",
+   "Negro": "ramo-de-globos-moto-de-carreras-2"
+  },
+  "sinStock": [
+   "Naranja"
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-coche-de-carreras",
+  "nombre": "Ramo de globos Sigma Coche de carreras Cumpleaños",
+  "cat": "tematicos",
+  "precio": 36.9,
+  "desc": "Un coche de carreras rojo sobre seis globos de feliz cumpleaños.",
+  "incluye": [
+   "1 globo grande con forma",
+   "6 globos de látex",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-coche-de-carreras-1",
+   "ramo-de-globos-coche-de-carreras-2",
+   "ramo-de-globos-coche-de-carreras-3"
+  ]
+ },
+ {
+  "slug": "globo-gigante-flamenco",
+  "nombre": "Globo Gigante Flamenco",
+  "cat": "gigantes",
+  "precio": 55.0,
+  "desc": "Mide 172 cm, flota con helio y parece que camina.",
+  "incluye": [
+   "1 globo gigante de 172 cm, ya inflado"
+  ],
+  "fotos": [
+   "globo-gigante-flamenco-1"
+  ]
+ },
+ {
+  "slug": "globo-gigante-estrellas-negras-y-oro",
+  "nombre": "Globo Gigante Estrellas negras y oro",
+  "cat": "gigantes",
+  "precio": 22.35,
+  "desc": "Una cascada de estrellas de metro y medio. No flota y aguanta días en interior.",
+  "incluye": [
+   "1 globo gigante de 86 × 149 cm, ya inflado"
+  ],
+  "fotos": [
+   "globo-gigante-estrellas-negras-y-oro-1"
+  ]
+ },
+ {
+  "slug": "kit-de-globos-futbol",
+  "nombre": "Kit de Globos Fútbol",
+  "cat": "tematicos",
+  "precio": 42.0,
+  "desc": "Trofeo, balones y estrellas. Eliges el globo principal: balón, copa, camiseta o escudo.",
+  "incluye": [
+   "Kit de globos de fútbol como el de la foto"
+  ],
+  "fotos": [
+   "kit-de-globos-futbol-1",
+   "kit-de-globos-futbol-2",
+   "kit-de-globos-futbol-3"
+  ],
+  "desde": true,
+  "precios": {
+   "Balón": 44.0,
+   "Copa del Mundo": 43.0,
+   "Copa Champions": 44.0,
+   "Camiseta Real Madrid": 44.0,
+   "Camiseta FC Barcelona": 44.0,
+   "Camiseta blanca": 42.0,
+   "Escudo Real Madrid": 45.0,
+   "Escudo Atlético de Madrid": 44.0
+  },
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Balón",
+     "Copa del Mundo",
+     "Copa Champions",
+     "Camiseta Real Madrid",
+     "Camiseta FC Barcelona",
+     "Camiseta blanca",
+     "Escudo Real Madrid",
+     "Escudo Atlético de Madrid"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-sigma-inicial-cumpleanos",
+  "nombre": "Ramo de globos Sigma Inicial Cumpleaños",
+  "cat": "ramos",
+  "precio": 36.9,
+  "desc": "Su inicial, en plata o en oro, sobre seis globos de feliz cumpleaños.",
+  "incluye": [
+   "1 globo grande con forma",
+   "6 globos de látex",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-sigma-inicial-cumpleanos-1",
+   "ramo-de-globos-sigma-inicial-cumpleanos-2"
+  ],
+  "opciones": [
+   {
+    "n": "Color",
+    "v": [
+     "Plata",
+     "Oro"
+    ]
+   }
+  ],
+  "fotoOpcion": {
+   "Plata": "ramo-de-globos-sigma-inicial-cumpleanos-1",
+   "Oro": "ramo-de-globos-sigma-inicial-cumpleanos-2"
+  },
+  "texto": "Qué inicial quieres"
+ },
+ {
+  "slug": "ramo-de-globos-sigma-happy-birthday",
+  "nombre": "Ramo de globos Sigma Happy Birthday",
+  "cat": "ramos",
+  "precio": 36.9,
+  "desc": "Elige la figura de arriba: tarta, caramelo, perrito, piruleta o botella, entre otras.",
+  "incluye": [
+   "1 globo grande con forma",
+   "6 globos de látex",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-sigma-happy-birthday-1",
+   "ramo-de-globos-sigma-happy-birthday-2",
+   "ramo-de-globos-sigma-happy-birthday-3",
+   "ramo-de-globos-sigma-happy-birthday-4",
+   "ramo-de-globos-sigma-happy-birthday-5",
+   "ramo-de-globos-sigma-happy-birthday-6",
+   "ramo-de-globos-sigma-happy-birthday-7",
+   "ramo-de-globos-sigma-happy-birthday-8"
+  ],
+  "desde": true,
+  "precios": {
+   "Caramelo": 36.9,
+   "Cupcake": 37.9,
+   "Perrito": 37.9,
+   "Piruleta": 37.9,
+   "Tarta estrellas": 37.9,
+   "Tarta elegante": 39.9,
+   "Tarta happy": 37.9,
+   "Tarta chorreante": 37.9,
+   "Jarra de cerveza": 37.9,
+   "Whisky": 37.9,
+   "Champagne": 36.9
+  },
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Caramelo",
+     "Cupcake",
+     "Perrito",
+     "Piruleta",
+     "Tarta estrellas",
+     "Tarta elegante",
+     "Tarta happy",
+     "Tarta chorreante",
+     "Jarra de cerveza",
+     "Whisky",
+     "Champagne"
+    ]
+   }
+  ],
+  "fotoOpcion": {
+   "Caramelo": "ramo-de-globos-sigma-happy-birthday-1",
+   "Cupcake": "ramo-de-globos-sigma-happy-birthday-2",
+   "Perrito": "ramo-de-globos-sigma-happy-birthday-3",
+   "Piruleta": "ramo-de-globos-sigma-happy-birthday-4",
+   "Tarta estrellas": "ramo-de-globos-sigma-happy-birthday-5",
+   "Tarta elegante": "ramo-de-globos-sigma-happy-birthday-6",
+   "Tarta happy": "ramo-de-globos-sigma-happy-birthday-1",
+   "Tarta chorreante": "ramo-de-globos-sigma-happy-birthday-7",
+   "Jarra de cerveza": "ramo-de-globos-sigma-happy-birthday-1",
+   "Whisky": "ramo-de-globos-sigma-happy-birthday-1",
+   "Champagne": "ramo-de-globos-sigma-happy-birthday-8"
+  }
+ },
+ {
+  "slug": "decoracion-cumpleanos-trio-clasico",
+  "nombre": "Decoración Cumpleaños Trío Clásico",
+  "cat": "decoracion",
+  "precio": 435.0,
+  "desc": "Tres arcos a distintas alturas con cuatro metros de guirnalda. Lo montamos y lo recogemos.",
+  "incluye": [
+   "3 arcos de 2,10, 1,80 y 1,50 m con funda",
+   "4 m de guirnalda orgánica de globos",
+   "Montaje en el lugar y recogida al terminar"
+  ],
+  "fotos": [
+   "decoracion-cumpleanos-trio-clasico-1"
+  ],
+  "texto": "Colores y nombre para el panel"
+ },
+ {
+  "slug": "ramo-de-globos-sigma-esfera-futbol-cumpleanos",
+  "nombre": "Ramo de globos Sigma Fútbol cumpleaños",
+  "cat": "tematicos",
+  "precio": 35.9,
+  "desc": "Balón, copa, camiseta o escudo sobre un ramo de globos con la edad.",
+  "incluye": [
+   "1 globo grande con forma",
+   "6 globos de látex",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-sigma-esfera-futbol-cumpleanos-1",
+   "ramo-de-globos-sigma-esfera-futbol-cumpleanos-2",
+   "ramo-de-globos-sigma-esfera-futbol-cumpleanos-3",
+   "ramo-de-globos-sigma-esfera-futbol-cumpleanos-4",
+   "ramo-de-globos-sigma-esfera-futbol-cumpleanos-5"
+  ],
+  "desde": true,
+  "precios": {
+   "Balón": 37.9,
+   "Copa Champions": 36.9,
+   "Copa del Mundo": 37.9,
+   "Camiseta Real Madrid": 37.9,
+   "Camiseta FC Barcelona": 37.9,
+   "Camiseta": 35.9,
+   "Escudo Real Madrid": 38.9,
+   "Escudo Atlético de Madrid": 37.9
+  },
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Balón",
+     "Copa Champions",
+     "Copa del Mundo",
+     "Camiseta Real Madrid",
+     "Camiseta FC Barcelona",
+     "Camiseta",
+     "Escudo Real Madrid",
+     "Escudo Atlético de Madrid"
+    ]
+   }
+  ],
+  "fotoOpcion": {
+   "Balón": "ramo-de-globos-sigma-esfera-futbol-cumpleanos-1",
+   "Copa Champions": "ramo-de-globos-sigma-esfera-futbol-cumpleanos-2",
+   "Copa del Mundo": "ramo-de-globos-sigma-esfera-futbol-cumpleanos-1",
+   "Camiseta Real Madrid": "ramo-de-globos-sigma-esfera-futbol-cumpleanos-3",
+   "Camiseta FC Barcelona": "ramo-de-globos-sigma-esfera-futbol-cumpleanos-4",
+   "Camiseta": "ramo-de-globos-sigma-esfera-futbol-cumpleanos-5",
+   "Escudo Real Madrid": "ramo-de-globos-sigma-esfera-futbol-cumpleanos-1",
+   "Escudo Atlético de Madrid": "ramo-de-globos-sigma-esfera-futbol-cumpleanos-1"
+  }
+ },
+ {
+  "slug": "ramo-en-escalera-feliz-cumpleanos-tonos-oro",
+  "nombre": "Ramo Escalera Feliz Cumpleaños Oro",
+  "cat": "ramos",
+  "precio": 27.9,
+  "desc": "Dos globos con mensaje de cumpleaños y tres lisos, a distintas alturas y en el mismo tono.",
+  "incluye": [
+   "3 globos de látex lisos con helio",
+   "2 globos de Feliz Cumpleaños",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-en-escalera-feliz-cumpleanos-tonos-oro-1"
+  ]
+ },
+ {
+  "slug": "globoom-multi-deportes",
+  "nombre": "Caja GloBOOM Multi Deportes",
+  "cat": "cajas",
+  "precio": 38.0,
+  "desc": "Abre la caja y suben tres balones: fútbol, baloncesto y tenis.",
+  "incluye": [
+   "1 globo metalizado de fútbol con helio",
+   "1 globo metalizado de baloncesto con helio",
+   "1 globo metalizado de tenis con helio",
+   "1 pesa",
+   "1 caja con tapa (100 × 50 × 50 cm)"
+  ],
+  "fotos": [
+   "globoom-multi-deportes-1"
+  ]
+ },
+ {
+  "slug": "ramo-deluxe-edad-increible",
+  "nombre": "Ramo deluxe edad increíble",
+  "cat": "edad",
+  "precio": 150.0,
+  "desc": "Corazones, corona y la edad en una composición de suelo muy cargada.",
+  "incluye": [],
+  "fotos": [
+   "ramo-deluxe-edad-increible-1"
+  ],
+  "texto": "Edad y colores que prefieres"
+ },
+ {
+  "slug": "globo-gigante-robot",
+  "nombre": "Globo Gigante Robot",
+  "cat": "gigantes",
+  "precio": 65.0,
+  "desc": "Un robot de metro y medio con un regalo en las manos. No flota y aguanta días en interior.",
+  "incluye": [
+   "1 globo gigante de 66 × 157 cm, ya inflado"
+  ],
+  "fotos": [
+   "globo-gigante-robot-1"
+  ]
+ },
+ {
+  "slug": "globo-gigante-botella-de-champagne",
+  "nombre": "Globo Gigante Botella de Champagne",
+  "cat": "gigantes",
+  "precio": 22.35,
+  "desc": "Una botella de casi metro y medio. No flota y aguanta días en interior.",
+  "incluye": [
+   "1 globo gigante de 83 × 139 cm, ya inflado"
+  ],
+  "fotos": [
+   "globo-gigante-botella-de-champagne-1"
+  ]
+ },
+ {
+  "slug": "caja-globoom-futbol-mundial",
+  "nombre": "Caja GloBOOM Fútbol Mundial",
+  "cat": "cajas",
+  "precio": 55.0,
+  "desc": "Abre la caja y sube la copa con balones y estrellas.",
+  "incluye": [
+   "1 globo de fútbol a elegir, con helio",
+   "2 globos metalizados de fútbol con helio",
+   "2 globos metalizados de estrella con helio",
+   "1 pesa",
+   "1 caja con tapa (100 × 50 × 50 cm)"
+  ],
+  "fotos": [
+   "caja-globoom-futbol-mundial-1",
+   "caja-globoom-futbol-mundial-2"
+  ],
+  "desde": true,
+  "precios": {
+   "Mundial 2026": 61.2,
+   "Mundial": 55.0
+  },
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Mundial 2026",
+     "Mundial"
+    ]
+   }
+  ],
+  "fotoOpcion": {
+   "Mundial 2026": "caja-globoom-futbol-mundial-1",
+   "Mundial": "caja-globoom-futbol-mundial-2"
+  },
+  "sinStock": [
+   "Mundial 2026"
+  ]
+ },
+ {
+  "slug": "caja-globoom-futbol",
+  "nombre": "Caja GloBOOM Fútbol",
+  "cat": "cajas",
+  "precio": 51.0,
+  "desc": "Abre la caja y sube el fútbol: balón, copa, camiseta o escudo, a elegir.",
+  "incluye": [
+   "1 globo de fútbol a elegir, con helio",
+   "2 globos metalizados de fútbol con helio",
+   "2 globos metalizados de estrella con helio",
+   "1 pesa",
+   "1 caja con tapa (100 × 50 × 50 cm)"
+  ],
+  "fotos": [
+   "caja-globoom-futbol-1"
+  ],
+  "desde": true,
+  "precios": {
+   "Balón": 56.0,
+   "Copa Champions": 56.0,
+   "Copa del Mundo": 55.0,
+   "Camiseta Real Madrid": 56.0,
+   "Camiseta FC Barcelona": 56.0,
+   "Camiseta blanca": 54.0,
+   "Escudo Real Madrid": 57.0,
+   "Escudo Atlético de Madrid": 51.0
+  },
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Balón",
+     "Copa Champions",
+     "Copa del Mundo",
+     "Camiseta Real Madrid",
+     "Camiseta FC Barcelona",
+     "Camiseta blanca",
+     "Escudo Real Madrid",
+     "Escudo Atlético de Madrid"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "caja-globoom-burbuja-feliz-cumpleanos",
+  "nombre": "Caja GloBOOM Burbuja Feliz Cumpleaños",
+  "cat": "cajas",
+  "precio": 32.0,
+  "desc": "Abre la caja y sube una burbuja con confeti o con pétalos.",
+  "incluye": [
+   "1 burbuja temática cumpleaños",
+   "1 pesa",
+   "1 caja con tapa (100 × 50 × 50 cm)"
+  ],
+  "fotos": [
+   "caja-globoom-burbuja-feliz-cumpleanos-1",
+   "caja-globoom-burbuja-feliz-cumpleanos-2",
+   "caja-globoom-burbuja-feliz-cumpleanos-3"
+  ],
+  "opciones": [
+   {
+    "n": "Burbuja",
+    "v": [
+     "Confeti",
+     "Pétalos"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "caja-globoom-mylares",
+  "nombre": "Caja GloBOOM Mylares",
+  "cat": "cajas",
+  "precio": 30.0,
+  "desc": "Abre la caja y suben de tres a seis globos metalizados. Eliges la forma.",
+  "incluye": [
+   "De 3 a 6 globos metalizados",
+   "1 pesa",
+   "1 caja con tapa de 100 × 50 × 50 cm"
+  ],
+  "fotos": [
+   "caja-globoom-mylares-1",
+   "caja-globoom-mylares-2",
+   "caja-globoom-mylares-3"
+  ],
+  "desde": true,
+  "precios": {
+   "3|Estrella": 30.0,
+   "3|Redondo": 30.0,
+   "3|Corazón": 30.0,
+   "4|Estrella": 35.5,
+   "4|Redondo": 35.5,
+   "4|Corazón": 35.5,
+   "5|Estrella": 41.0,
+   "5|Redondo": 41.0,
+   "5|Corazón": 41.0,
+   "6|Estrella": 46.5,
+   "6|Redondo": 46.5,
+   "6|Corazón": 46.5
+  },
+  "opciones": [
+   {
+    "n": "Globos",
+    "v": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   {
+    "n": "Forma",
+    "v": [
+     "Estrella",
+     "Redondo",
+     "Corazón"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "decoracion-super-set-panel-destellos-cumpleanos",
+  "nombre": "Decoración Súper Set Panel destellos Cumpleaños",
+  "cat": "decoracion",
+  "precio": 785.0,
+  "desc": "Pared de lentejuelas de tres metros, panel y guirnalda. Lo montamos y lo recogemos.",
+  "incluye": [
+   "Pared de lentejuelas de 2,10 × 3 m",
+   "1 panel central de 2,10 m con funda",
+   "4 m de guirnalda orgánica de globos",
+   "Montaje en el lugar y recogida al terminar"
+  ],
+  "fotos": [
+   "decoracion-super-set-panel-destellos-cumpleanos-1",
+   "decoracion-super-set-panel-destellos-cumpleanos-2"
+  ],
+  "texto": "Colores y nombre para el panel"
+ },
+ {
+  "slug": "decoracion-cumpleanos-duo-principal",
+  "nombre": "Decoración Cumpleaños Dúo Principal",
+  "cat": "decoracion",
+  "precio": 350.0,
+  "desc": "Dos arcos y una guirnalda doble para la mesa de la tarta. Lo montamos y lo recogemos.",
+  "incluye": [
+   "2 arcos de 2,10 y 1,80 m con funda",
+   "3 m de guirnalda orgánica de globos",
+   "Montaje en el lugar y recogida al terminar"
+  ],
+  "fotos": [
+   "decoracion-cumpleanos-duo-principal-1",
+   "decoracion-cumpleanos-duo-principal-2"
+  ],
+  "texto": "Colores y nombre para el panel"
+ },
+ {
+  "slug": "decoracion-cumpleanos-panel-only",
+  "nombre": "Decoración Cumpleaños Panel Only",
+  "cat": "decoracion",
+  "precio": 250.0,
+  "desc": "Un arco de 2,10 m con guirnalda, a la altura justa para la foto de grupo. Con montaje.",
+  "incluye": [
+   "1 arco de 2,10 m con funda",
+   "2 m de guirnalda orgánica de globos",
+   "Montaje en el lugar y desmontaje"
+  ],
+  "fotos": [
+   "decoracion-cumpleanos-panel-only-1"
+  ],
+  "texto": "Colores y nombre para el panel"
+ },
+ {
+  "slug": "ramo-de-globos-sigma-huella-cumpleanos",
+  "nombre": "Ramo de globos Sigma Huella Cumpleaños",
+  "cat": "tematicos",
+  "precio": 36.9,
+  "desc": "Una huella gigante sobre un ramo de globos con la edad. Para quien adora a su perro.",
+  "incluye": [
+   "1 globo grande con forma",
+   "6 globos de látex",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-sigma-huella-cumpleanos-1"
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-sigma-cumpleanos-burbujas",
+  "nombre": "Ramo de globos Sigma Burbuja Cumpleaños",
+  "cat": "ramos",
+  "precio": 38.65,
+  "desc": "Una burbuja de cumpleaños sobre un ramo de globos. Hay nueve modelos.",
+  "incluye": [
+   "1 burbuja de cumpleaños",
+   "Globos de látex a juego"
+  ],
+  "fotos": [
+   "ramo-de-globos-sigma-cumpleanos-burbujas-1",
+   "ramo-de-globos-sigma-cumpleanos-burbujas-2",
+   "ramo-de-globos-sigma-cumpleanos-burbujas-3",
+   "ramo-de-globos-sigma-cumpleanos-burbujas-4",
+   "ramo-de-globos-sigma-cumpleanos-burbujas-5"
+  ],
+  "desde": true,
+  "precios": {
+   "Azul y oro": 38.65,
+   "Rosa y oro": 38.65,
+   "Unicornio": 38.65,
+   "Estrellas": 38.65,
+   "Cupcakes": 38.65,
+   "Pétalos": 41.9,
+   "Confeti": 41.9,
+   "Velitas": 38.65,
+   "Fiesta sorpresa": 38.65
+  },
+  "opciones": [
+   {
+    "n": "Burbuja",
+    "v": [
+     "Azul y oro",
+     "Rosa y oro",
+     "Unicornio",
+     "Estrellas",
+     "Cupcakes",
+     "Pétalos",
+     "Confeti",
+     "Velitas",
+     "Fiesta sorpresa"
+    ]
+   }
+  ],
+  "sinStock": [
+   "Velitas"
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-sigma-cumpleanos",
+  "nombre": "Ramo de globos Sigma Cumpleaños",
+  "cat": "ramos",
+  "precio": 36.9,
+  "desc": "Una figura grande a elegir sobre un ramo de globos de colores.",
+  "incluye": [
+   "1 globo grande con forma",
+   "Globos de látex a juego"
+  ],
+  "fotos": [
+   "ramo-de-globos-sigma-cumpleanos-1",
+   "ramo-de-globos-sigma-cumpleanos-2",
+   "ramo-de-globos-sigma-cumpleanos-3",
+   "ramo-de-globos-sigma-cumpleanos-4",
+   "ramo-de-globos-sigma-cumpleanos-5",
+   "ramo-de-globos-sigma-cumpleanos-6",
+   "ramo-de-globos-sigma-cumpleanos-7"
+  ],
+  "desde": true,
+  "precios": {
+   "Tarta de estrellas": 37.9,
+   "Piruleta": 37.9,
+   "Tarta elegante": 39.9,
+   "Perrito": 37.9,
+   "Cupcake": 37.9,
+   "Caramelo": 36.9,
+   "Botella de champagne": 36.9
+  },
+  "opciones": [
+   {
+    "n": "Modelo",
+    "v": [
+     "Tarta de estrellas",
+     "Piruleta",
+     "Tarta elegante",
+     "Perrito",
+     "Cupcake",
+     "Caramelo",
+     "Botella de champagne"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-coche-de-policia",
+  "nombre": "Ramo de globos Sigma Coche de Policía Cumpleaños",
+  "cat": "tematicos",
+  "precio": 36.9,
+  "desc": "Un coche de policía sobre un ramo de globos con la edad.",
+  "incluye": [
+   "1 globo grande con forma",
+   "6 globos de látex",
+   "1 pesa"
+  ],
+  "fotos": [
+   "ramo-de-globos-coche-de-policia-1"
+  ]
+ },
+ {
+  "slug": "ramo-de-globos-coquette",
+  "nombre": "Ramo de globos Coquette",
+  "cat": "ramos",
+  "precio": 98.0,
+  "desc": "Corazones rojos y burbujas con los nombres que quieras.",
+  "incluye": [],
+  "fotos": [
+   "ramo-de-globos-coquette-1",
+   "ramo-de-globos-coquette-2",
+   "ramo-de-globos-coquette-3"
+  ],
+  "texto": "Nombre o frase"
+ },
+ {
+  "slug": "medio-arco-organico-edad-cumpleanos",
+  "nombre": "Medio Arco Orgánico Edad Cumpleaños",
+  "cat": "decoracion",
+  "precio": 320.0,
+  "desc": "Medio arco de globos cromados con la edad al lado. Lo montamos en tu fiesta.",
+  "incluye": [
+   "Medio arco orgánico de globos cromados",
+   "Medidas aproximadas: 180 cm de alto y 120-140 cm de ancho",
+   "Montaje presencial, unas 2 horas"
+  ],
+  "fotos": [
+   "medio-arco-organico-edad-cumpleanos-1"
+  ],
+  "texto": "Edad y colores que prefieres"
+ },
+ {
+  "slug": "cielo-en-flor-techo-de-globos-con-paniculata",
+  "nombre": "Jardín Suspendido · Techo de globos con paniculata",
+  "cat": "decoracion",
+  "precio": 150.0,
+  "desc": "Globos pegados al techo y ramilletes de paniculata flotando sobre la mesa.",
+  "incluye": [
+   "25, 50, 75 o 100 globos con helio",
+   "Ramilletes de paniculata blanca"
+  ],
+  "fotos": [
+   "cielo-en-flor-techo-de-globos-con-paniculata-1",
+   "cielo-en-flor-techo-de-globos-con-paniculata-2"
+  ],
+  "desde": true,
+  "precios": {
+   "25": 150.0,
+   "50": 300.0,
+   "75": 450.0,
+   "100": 600.0
+  },
+  "opciones": [
+   {
+    "n": "Globos",
+    "v": [
+     "25",
+     "50",
+     "75",
+     "100"
+    ]
+   }
+  ]
+ }
+]

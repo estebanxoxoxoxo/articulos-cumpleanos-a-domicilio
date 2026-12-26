@@ -1,0 +1,8 @@
+{
+  "name": "articulos-cumpleanos-a-domicilio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tienda de globos de cumpleaños a domicilio con envío gratis",
+  "scripts": { "dev": "node serve.js", "build": "node build.js" },
+  "engines": { "node": ">=18" }
+}
