@@ -28,7 +28,7 @@ function inicio() {
     </form>
   </div>
   <div class="hero-globos" aria-hidden="true">
-    <svg class="hilos"><path/><path/></svg>
+    <canvas class="lazos"></canvas>
     <canvas></canvas>
     <p class="sin-gl" hidden>${edad}</p>
   </div>

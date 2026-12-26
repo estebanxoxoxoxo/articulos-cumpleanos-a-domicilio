@@ -20,7 +20,9 @@ En Vercel funciona sin configurar nada: `vercel.json` ya indica el comando y la 
 | `assets/img/p/` | Fotos. Cada una va en dos tamaños: `nombre.webp` (1000 px) y `nombre-m.webp` (520 px) |
 | `src/paginas.js` | Textos de la portada, las fichas, las preguntas y el aviso legal |
 | `assets/css/tienda.css` | Diseño |
-| `assets/js/globos.js` | Los números metalizados en 3D (WebGL) |
+| `assets/js/globos.js` | Los números metalizados (WebGL), con su cinta y su contrapeso |
+| `assets/img/foil/` | Relieve de cada número, salido de una simulación de inflado |
+| `herramientas/foil/` | La simulación. Solo hace falta para cambiar la forma de los números |
 | `assets/js/tienda.js` | Edad y color, catálogo, ficha, cesta y pedido |
 
 ### Campos de un producto

@@ -61,16 +61,9 @@
   });
   if ($('[data-elige]')) $('[data-elige]').addEventListener('submit', (e) => e.preventDefault());
 
-  const lienzo = $('.hero-globos canvas') || $('.previa canvas');
+  const lienzo = $('.hero-globos canvas:not(.lazos)') || $('.previa canvas');
   if (lienzo) {
-    const hilos = $$('.hilos path');
-    globos = window.Globos.montar(lienzo, hilos.length && ((pos, W, H, t) => {
-      pos.forEach(([x, y, e], i) => {
-        const fin = W / 2 + (i ? 10 : -6) * e * 0.4;
-        const v = Math.sin(t * 0.9 + i * 2) * 9;
-        hilos[i].setAttribute('d', `M${x} ${y - 4}C${x + v} ${y + (H - y) * 0.45} ${fin - v * 2} ${y + (H - y) * 0.6} ${fin} ${H + 10}`);
-      });
-    }));
+    globos = window.Globos.montar(lienzo, $('.hero-globos .lazos'));
     if (!globos) { lienzo.hidden = true; const s = $('.sin-gl'); if (s) s.hidden = false; const p = $('.previa'); if (p) p.hidden = true; }
   }
   if (P && P.colorFijo) col = P.colorFijo;

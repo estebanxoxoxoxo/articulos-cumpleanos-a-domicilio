@@ -41,14 +41,16 @@ svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-lin
 .cesta-btn b{background:var(--fondo);color:var(--tinta);min-width:23px;height:23px;border-radius:99px;font-size:13px;display:grid;place-items:center;padding:0 6px}
 
 /* Portada */
-.hero{position:relative;background:var(--fondo);min-height:min(100svh,880px);display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);align-items:center;padding:86px var(--m) 40px;overflow:hidden}
+.hero{position:relative;isolation:isolate;background:var(--fondo);min-height:min(100svh,880px);display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);align-items:center;padding:86px var(--m) 40px;overflow:hidden}
+.hero>*{position:relative}
+/* La luz de la ventana en la pared, como en las fotos */
+.hero::before{content:"";position:absolute;inset:-15% -15% -15% 32%;pointer-events:none;background:linear-gradient(104deg,transparent 22%,#fff 23%,#fff 38%,transparent 39%,transparent 41.5%,#fff 42.5%,#fff 57%,transparent 58%);opacity:.32;filter:blur(16px);transform:skewY(-9deg);z-index:-1;-webkit-mask:radial-gradient(closest-side,#000 35%,transparent);mask:radial-gradient(closest-side,#000 35%,transparent)}
 .hero h1{position:relative;z-index:1;font-size:clamp(50px,6.25vw,112px);font-weight:900;font-stretch:124%;line-height:.92;letter-spacing:-.045em}
 .hero-sub{font-size:clamp(17px,1.4vw,20px);max-width:29em;margin:22px 0 30px}
 .hero-ctl{display:grid;gap:24px;justify-items:start}
 .hero-col p{margin-bottom:10px}
 .hero-globos{position:relative;align-self:stretch;margin:-20px calc(var(--m)*-1) -40px 0}
 .hero-globos canvas{position:absolute;inset:0;width:100%;height:100%}
-.hilos{position:absolute;inset:0;width:100%;height:100%;stroke:color-mix(in srgb,var(--tinta) 55%,var(--fondo));stroke-width:1.6}
 .sin-gl{position:absolute;inset:0;display:grid;place-items:center;font:900 30vw/1 Anybody}
 
 .edad{display:inline-flex;align-items:center;background:#fff;border-radius:99px;padding:6px}
@@ -228,9 +230,10 @@ svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-lin
   .cab{gap:12px;padding:12px var(--m)}
   .cab nav{display:none}
   .hero{grid-template-columns:1fr;padding:74px var(--m) 36px;min-height:0}
+  .hero::before{inset:0 -45% 25%}
   .hero-txt{display:contents}
   .hero h1{order:1;font-size:clamp(40px,13.1vw,92px)}
-  .hero-globos{order:2;height:min(80vw,440px);margin:10px calc(var(--m)*-1) 0}
+  .hero-globos{order:2;height:min(116vw,560px);margin:10px calc(var(--m)*-1) 0}
   .hero-ctl{order:3;gap:20px;justify-items:stretch}
   .hero-sub{order:4;margin:22px 0 0}
   .hero .edad{justify-content:space-between}
